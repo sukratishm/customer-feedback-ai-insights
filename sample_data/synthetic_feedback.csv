@@ -1,0 +1,2101 @@
+id,date,source,customer_segment,rating,text
+syn-1,2025-10-25,intercom,consumer,4,it is confusing to invite new teammates!!!
+syn-2,2025-10-25,survey,mid-market,4,Dashboard is painfully slow since the last update!!!
+syn-3,2025-12-17,intercom,enterprise,4,Considering canceling because it's unreliable
+syn-4,2025-12-07,intercom,consumer,3,The settings menu is hard to find
+syn-5,2026-02-16,survey,smb,4,Need better notifications for edits on the enterprise plan
+syn-6,2025-10-02,zendesk,consumer,2,We  need  approval  workflows  since  the  last  update
+syn-7,2026-02-27,zendesk,enterprise,3,CSV import mapping keeps resetting on Chrome
+syn-8,2025-09-30,survey,mid-market,3,Sync is unreliable across devices after migration
+syn-9,2025-12-11,zendesk,mid-market,5,iOS app crashes on launch
+syn-10,2025-10-12,intercom,startup,4,Duplicate records are created on import
+syn-11,2025-10-27,app_store,smb,1,Need templates for common workflows for new users!!!
+syn-12,2026-01-27,email,enterprise,3,SOC2 report is required for our team
+syn-13,2025-12-21,survey,enterprise,1,We  need  annual  discounts  this  week
+syn-14,2025-11-09,intercom,consumer,2,Too  many  notification  emails
+syn-15,2025-09-18,zendesk,smb,4,Offline mode would be helpful for new users
+syn-16,2025-10-23,zendesk,consumer,2,collaboration  feels  clunky
+syn-17,2026-01-12,app_store,startup,2,I  keep  getting  an  error  on  teh  settings  page
+syn-18,2026-01-24,intercom,enterprise,4,Offline mode would be helpful
+syn-19,2025-11-30,slack,smb,1,Collaboration  feels  clunky  when  multiple  users  edit
+syn-20,2025-11-20,email,enterprise,1,"Great product, support is fantastic for admins"
+syn-21,2025-12-01,intercom,mid-market,4,I keep getting an error on the settings page
+syn-22,2025-10-22,slack,startup,2,The save button doesn't do anything with large datasets
+syn-23,2025-10-15,survey,consumer,5,Charges  don't  match  usage  for  our  team
+syn-24,2025-11-30,intercom,consumer,2,need a jira integration!!!
+syn-25,2025-12-23,zendesk,smb,4,File upload stalls at 90% on Chrome
+syn-26,2025-10-05,email,enterprise,1,Offline  mode  would  be  helpful
+syn-27,2025-10-25,slack,smb,5,Charges don't match usage in production
+syn-28,2026-02-02,app_store,smb,5,Comments disappear after refresh on Chrome
+syn-29,2026-02-28,intercom,startup,3,Please add a lower-tier plan on Chrome
+syn-30,2025-11-24,email,enterprise,1,Dashboard is painfully slow this week
+syn-31,2025-12-10,intercom,smb,2,A  calendar  view  would  be  amazing  when  multiple  users  edit
+syn-32,2026-01-12,zendesk,mid-market,4,Our team adopted this quickly with large datasets
+syn-33,2026-01-09,app_store,mid-market,1,The report screen is broken and won't load
+syn-34,2026-01-14,zendesk,enterprise,2,Rollback failed after update for admins
+syn-35,2025-10-27,app_store,enterprise,1,Sync is unreliable across devices on the enterprise plan
+syn-36,2025-11-03,intercom,startup,5,We might churn if this isn't fixed soon in the mobile app
+syn-37,2025-12-19,email,smb,1,charges don't match usage during onboarding
+syn-38,2025-09-24,survey,mid-market,5,We need data residency options during onboarding
+syn-39,2025-12-21,survey,startup,4,SOC2 report is required for our team
+syn-40,2025-09-25,slack,consumer,3,Hard to understand overage fees
+syn-41,2025-11-12,email,enterprise,4,can you add slack notifications
+syn-42,2026-02-14,survey,mid-market,2,we need better onboarding help on safari
+syn-43,2025-10-12,app_store,startup,5,We need recurring tasks when multiple users edit
+syn-44,2025-10-01,app_store,consumer,4,We need better onboarding help this week
+syn-45,2026-02-06,zendesk,mid-market,4,This tool saves us hours every week on Safari
+syn-46,2025-11-26,survey,consumer,1,Offline mode would be helpful during onboarding
+syn-47,2025-10-27,slack,consumer,5,Data loss after migration in production
+syn-48,2026-01-30,survey,mid-market,5,The analytics view is excellent during onboarding
+syn-49,2025-12-06,app_store,mid-market,4,The  save  button  doesn't  do  anything  on  Chrome!!!
+syn-50,2026-02-21,survey,enterprise,5,We need cohort analysis
+syn-51,2026-01-21,intercom,consumer,2,App freezes when filtering by tags on the enterprise plan
+syn-52,2026-01-30,email,consumer,1,"Great product, support is fantastic on the enterprise plan"
+syn-53,2026-01-22,intercom,consumer,2,Zapier triggers are delayed for our team
+syn-54,2025-12-15,email,startup,3,Navigation is inconsistent between pages!!!
+syn-55,2025-10-02,survey,mid-market,4,add a public api for reporting
+syn-56,2025-11-22,slack,consumer,3,Webhook retries are not documented
+syn-57,2025-09-23,survey,smb,1,Retention view is missing on the enterprise plan
+syn-58,2026-01-02,email,enterprise,5,Numbers don't match between pages since the last update
+syn-59,2025-11-08,survey,enterprise,1,Billing page is confusing during onboarding
+syn-60,2025-11-25,slack,consumer,3,Permissions are too broad since the last update
+syn-61,2025-10-27,slack,mid-market,2,Tasks are not assigned clearly in the mobile app!!!
+syn-62,2026-01-23,app_store,mid-market,3,Hard to understand overage fees after migration
+syn-63,2026-02-09,slack,startup,1,Zapier triggers are delayed for new users
+syn-64,2025-11-11,intercom,enterprise,4,data sync failed and now it's stuck for admins
+syn-65,2026-01-09,intercom,consumer,4,Duplicate  records  are  created  on  import  on  Chrome
+syn-66,2026-02-26,email,enterprise,2,Fast setup and easy to use for admins
+syn-67,2025-09-18,email,startup,3,Charges don't match usage
+syn-68,2025-10-04,email,mid-market,4,Loading the timeline takes more than 30 seconds in the mobile app
+syn-69,2025-12-25,email,consumer,3,the ui feels cluttered this week
+syn-70,2026-02-21,email,enterprise,4,We need recurring tasks in the mobile app
+syn-71,2026-03-08,slack,smb,5,Trends chart is confusing on the enterprise plan
+syn-72,2025-11-08,intercom,startup,3,The page lags when I open large projects on Chrome
+syn-73,2025-12-01,email,enterprise,4,Docs are missing key steps on the enterprise plan
+syn-74,2025-09-26,email,startup,4,We want role-based permissions on the enterprise plan
+syn-75,2025-10-24,zendesk,smb,4,Loading the timeline takes more than 30 seconds after migration
+syn-76,2025-10-23,survey,enterprise,2,Duplicate records are created on import on Chrome
+syn-77,2025-09-14,app_store,startup,4,The empty state doesn't explain what to do
+syn-78,2026-02-24,app_store,startup,3,Timezone handling is inconsistent this week
+syn-79,2025-11-19,email,startup,3,Considering canceling because it's unreliable in the mobile app
+syn-80,2026-01-11,email,startup,2,Trends chart is confusing
+syn-81,2025-09-28,zendesk,startup,1,Support response was slow for admins
+syn-82,2025-11-17,intercom,mid-market,4,Mobile  search  doesn't  work!!!
+syn-83,2025-09-22,email,startup,3,Mobile app keeps logging me out in the mobile app
+syn-84,2026-02-18,survey,enterprise,1,Tags disappear after save on the enterprise plan
+syn-85,2025-12-08,survey,mid-market,2,Approval steps are too rigid!!!
+syn-86,2026-01-11,survey,consumer,2,We need better onboarding help!!!
+syn-87,2025-12-30,slack,consumer,2,The analytics view is excellent
+syn-88,2025-11-17,app_store,mid-market,4,Need custom fields for projects
+syn-89,2025-09-26,survey,smb,1,Duplicate  records  are  created  on  import  after  migration
+syn-90,2025-12-13,zendesk,mid-market,5,File upload stalls at 90%
+syn-91,2025-10-16,app_store,mid-market,1,We might churn if this isn't fixed soon
+syn-92,2025-11-05,app_store,mid-market,3,Please add SSO enforcement
+syn-93,2026-01-15,slack,startup,5,Numbers don't match between pages!!!
+syn-94,2025-10-15,survey,smb,1,Comments need @mentions
+syn-95,2025-11-15,slack,smb,4,The analytics view is excellent for new users
+syn-96,2026-02-07,survey,startup,3,i can't find the export button for our team
+syn-97,2026-01-01,intercom,smb,2,We need better onboarding help
+syn-98,2025-09-29,app_store,enterprise,4,Can't bulk archive projects!!!
+syn-99,2025-10-01,email,enterprise,1,we might churn if this isn't fixed soon
+syn-100,2025-10-14,zendesk,mid-market,3,Exported data doesn't match dashboard
+syn-101,2026-02-13,slack,enterprise,2,Mobile search doesn't work when multiple users edit
+syn-102,2025-11-26,email,enterprise,1,PDF  export  produces  a  blank  file
+syn-103,2026-03-02,slack,consumer,3,Data refresh is too infrequent!!!
+syn-104,2025-11-20,intercom,enterprise,3,we need recurring tasks for admins
+syn-105,2025-10-29,app_store,startup,5,Mobile app keeps logging me out after migration
+syn-106,2025-11-17,survey,startup,1,Support response was slow
+syn-107,2026-02-20,intercom,startup,1,Funnel  view  would  be  helpful  in  the  mobile  app
+syn-108,2025-12-13,slack,startup,1,Too many notification emails for our team
+syn-109,2026-02-14,app_store,consumer,3,We need data residency options on the enterprise plan
+syn-110,2025-09-22,slack,consumer,1,Navigation is inconsistent between pages with large datasets
+syn-111,2026-02-05,email,startup,1,Considering canceling because it's unreliable on Safari
+syn-112,2025-12-24,slack,smb,5,Offline mode would be helpful
+syn-113,2025-11-09,email,startup,4,Please add dark mode with large datasets
+syn-114,2025-10-30,slack,smb,1,We might churn if this isn't fixed soon!!!
+syn-115,2026-01-07,app_store,smb,1,The analytics view is excellent
+syn-116,2025-09-23,app_store,enterprise,4,Two-factor auth looped me back to login
+syn-117,2025-11-27,app_store,enterprise,4,Latency spikes during peak hours on the enterprise plan
+syn-118,2026-02-14,zendesk,startup,5,PDF export produces a blank file after migration
+syn-119,2025-11-03,slack,enterprise,5,System feels unstable when multiple users edit
+syn-120,2026-01-28,email,mid-market,1,please add a lower-tier plan when multiple users edit!!!
+syn-121,2025-10-02,email,smb,3,CSV import mapping keeps resetting after migration
+syn-122,2026-02-23,app_store,startup,4,Push notifications arrive hours late for admins
+syn-123,2025-10-23,slack,enterprise,4,Dashboard is painfully slow in teh mobile app
+syn-124,2025-12-16,slack,enterprise,5,Please add a lower-tier plan
+syn-125,2025-12-31,survey,startup,3,Need a Jira integration for admins
+syn-126,2025-10-10,zendesk,smb,1,App freezes when filtering by tags on the enterprise plan
+syn-127,2025-12-24,email,startup,3,Android app is missing key features on Chrome
+syn-128,2025-09-23,survey,consumer,3,Offline  mode  would  be  helpful
+syn-129,2026-02-02,intercom,smb,1,PDF export produces a blank file since the last update
+syn-130,2025-09-17,email,mid-market,4,App freezes when filtering by tags
+syn-131,2025-11-19,zendesk,consumer,2,Latency spikes during peak hours on Safari
+syn-132,2025-10-29,survey,mid-market,2,SOC2 report is required
+syn-133,2026-02-10,app_store,enterprise,2,android app is missing key features for admins
+syn-134,2025-12-14,intercom,startup,1,If the outage happens again we will leave!!!
+syn-135,2025-09-28,app_store,mid-market,2,system feels unstable during onboarding
+syn-136,2025-10-07,intercom,enterprise,1,Bulk actions time out
+syn-137,2025-12-30,zendesk,smb,1,We might churn if this isn't fixed soon
+syn-138,2025-10-27,intercom,consumer,5,Loading the timeline takes more than 30 seconds with large datasets!!!
+syn-139,2026-02-20,email,smb,1,Our team adopted this quickly during onboarding
+syn-140,2026-02-24,app_store,mid-market,1,The  save  button  doesn't  do  anything
+syn-141,2025-09-16,survey,mid-market,2,Exported data doesn't match dashboard for new users
+syn-142,2025-12-02,email,startup,3,Need custom fields for projects since the last update
+syn-143,2025-12-09,survey,startup,4,Loading the timeline takes more than 30 seconds when multiple users edit
+syn-144,2026-02-20,slack,startup,1,Sync is unreliable across devices
+syn-145,2025-12-25,survey,consumer,4,we need better onboarding help
+syn-146,2025-10-01,intercom,enterprise,4,CSV import mapping keeps resetting for our team
+syn-147,2025-11-21,intercom,mid-market,1,need better notifications for edits
+syn-148,2025-12-09,app_store,startup,1,Our team adopted this quickly during onboarding!!!
+syn-149,2025-11-06,email,startup,5,mobile search doesn't work in production
+syn-150,2025-11-08,zendesk,enterprise,2,Navigation is inconsistent between pages
+syn-151,2025-12-22,slack,smb,1,Need custom fields for projects on Safari!!!
+syn-152,2025-11-03,zendesk,enterprise,2,Please add SSO enforcement
+syn-153,2026-02-19,intercom,smb,4,iOS app crashes on launch
+syn-154,2025-11-18,survey,consumer,3,Tags disappear after save during onboarding!!!
+syn-155,2026-02-10,email,mid-market,3,Mobile  search  doesn't  work
+syn-156,2026-02-21,app_store,mid-market,5,Webhooks fail intermittently on Safari
+syn-157,2025-10-16,zendesk,mid-market,5,We might churn if this isn't fixed soon!!!
+syn-158,2026-01-05,slack,mid-market,5,Retention view is missing!!!
+syn-159,2025-11-10,zendesk,startup,3,We need better onboarding help
+syn-160,2025-12-23,slack,smb,3,We need recurring tasks
+syn-161,2025-11-18,zendesk,mid-market,1,We saw multiple outages this week!!!
+syn-162,2025-12-20,email,smb,2,Bulk actions time out
+syn-163,2025-12-03,email,startup,2,CSV  import  mapping  keeps  resetting
+syn-164,2025-10-27,intercom,enterprise,4,Please add a lower-tier plan in the mobile app
+syn-165,2026-01-23,app_store,consumer,3,Android app is missing key features
+syn-166,2026-02-09,intercom,startup,3,Please support multi-currency billing with large datasets
+syn-167,2026-03-02,intercom,mid-market,3,Trends chart is confusing
+syn-168,2025-12-03,email,smb,5,Tags disappear after save after migration!!!
+syn-169,2025-12-09,app_store,enterprise,4,Trends chart is confusing
+syn-170,2026-02-28,email,startup,2,We need audit logs for compliance in the mobile app
+syn-171,2025-11-21,app_store,startup,2,We saw multiple outages this week
+syn-172,2025-09-14,zendesk,consumer,2,We couldn't reach anyone during outage with large datasets
+syn-173,2025-12-13,slack,smb,5,Need weekly email reports during onboarding
+syn-174,2025-12-30,slack,mid-market,4,Timezone handling is inconsistent
+syn-175,2025-12-02,app_store,mid-market,3,Funnel view would be helpful with large datasets
+syn-176,2025-10-27,app_store,consumer,3,Bulk actions time out
+syn-177,2025-10-01,zendesk,enterprise,1,Mobile app keeps logging me out
+syn-178,2025-11-29,slack,startup,4,Docs are missing key steps!!!
+syn-179,2026-03-04,zendesk,startup,2,Charges don't match usage on Chrome
+syn-180,2026-02-14,app_store,smb,4,latency spikes during peak hours
+syn-181,2025-11-16,slack,smb,2,timezone handling is inconsistent
+syn-182,2025-11-30,survey,consumer,3,PDF export produces a blank file
+syn-183,2025-12-05,zendesk,startup,3,Please  support  multi-currency  billing
+syn-184,2025-12-25,zendesk,startup,5,we need cohort analysis after migration
+syn-185,2025-11-11,zendesk,startup,5,We need audit logs for compliance
+syn-186,2026-01-09,slack,consumer,1,Collaboration feels clunky
+syn-187,2025-10-18,email,mid-market,2,Need templates for common workflows!!!
+syn-188,2025-11-19,intercom,startup,2,Retention view is missing on the enterprise plan
+syn-189,2026-03-13,slack,mid-market,5,The help center search doesn't work for new users
+syn-190,2026-03-05,app_store,startup,2,please add dark mode on safari
+syn-191,2025-12-07,survey,enterprise,5,Offline mode would be helpful
+syn-192,2026-03-13,intercom,smb,4,Offline mode would be helpful
+syn-193,2026-02-13,intercom,startup,5,We need better onboarding help since the last update
+syn-194,2026-01-10,slack,enterprise,4,Login fails with a 500 error on the enterprise plan
+syn-195,2025-10-17,app_store,consumer,5,Approval steps are too rigid with large datasets!!!
+syn-196,2025-10-22,email,mid-market,4,Exported data doesn't match dashboard this week
+syn-197,2025-11-27,survey,mid-market,3,Duplicate records are created on import
+syn-198,2025-11-15,intercom,consumer,4,We saw multiple outages this week
+syn-199,2025-12-09,intercom,consumer,2,We need better onboarding help during onboarding
+syn-200,2025-09-23,email,mid-market,4,Bulk actions time out after migration
+syn-201,2025-11-11,zendesk,consumer,2,Please add a lower-tier plan for our team
+syn-202,2025-12-11,email,startup,4,We saw multiple outages this week with large datasets
+syn-203,2026-01-16,slack,mid-market,1,The  empty  state  doesn't  explain  what  to  do
+syn-204,2025-12-06,email,mid-market,4,We paused renewal due to missing features
+syn-205,2025-12-13,zendesk,mid-market,5,We need cohort analysis
+syn-206,2026-02-22,slack,enterprise,1,timezone  handling  is  inconsistent
+syn-207,2025-12-08,intercom,consumer,5,we couldn't reach anyone during outage
+syn-208,2025-12-30,intercom,consumer,4,Data refresh is too infrequent for new users!!!
+syn-209,2025-12-13,app_store,startup,1,API docs are outdated
+syn-210,2025-09-27,slack,enterprise,1,Collaboration feels clunky since the last update
+syn-211,2025-09-29,app_store,consumer,1,data loss after migration for admins
+syn-212,2025-09-19,app_store,consumer,5,Loading the timeline takes more than 30 seconds when multiple users edit
+syn-213,2025-12-02,intercom,smb,2,The page lags when I open large projects
+syn-214,2026-02-06,slack,enterprise,5,Fast setup and easy to use
+syn-215,2025-12-02,app_store,enterprise,3,Comments need @mentions since the last update
+syn-216,2026-02-20,email,smb,2,Can't bulk archive projects for new users
+syn-217,2026-02-14,intercom,enterprise,3,We need bulk editing for tasks during onboarding
+syn-218,2025-11-29,intercom,enterprise,1,Automations are limited
+syn-219,2026-02-20,slack,consumer,2,need better notifications for edits after migration
+syn-220,2025-11-26,app_store,startup,1,salesforce sync is incomplete in the mobile app
+syn-221,2026-02-07,app_store,enterprise,4,Version history is missing
+syn-222,2025-09-28,email,mid-market,3,Retention view is missing
+syn-223,2025-12-29,slack,startup,5,Trends chart is confusing
+syn-224,2025-10-25,zendesk,consumer,1,This tool saves us hours every week when multiple users edit
+syn-225,2025-09-22,survey,mid-market,3,Approval steps are too rigid in the mobile app!!!
+syn-226,2025-11-11,email,startup,5,this tool saves us hours every week
+syn-227,2026-02-14,zendesk,smb,2,We need better onboarding help in production
+syn-228,2025-11-23,intercom,enterprise,1,File upload stalls at 90%
+syn-229,2025-11-15,slack,consumer,5,We might churn if this isn't fixed soon for new users
+syn-230,2026-02-05,app_store,smb,3,Android  app  is  missing  key  features
+syn-231,2025-12-27,intercom,enterprise,1,Approval steps are too rigid in production
+syn-232,2025-11-24,survey,mid-market,4,Need weekly email reports with large datasets
+syn-233,2025-10-13,survey,startup,1,Webhooks fail intermittently!!!
+syn-234,2026-01-25,app_store,smb,2,invoicing lacks purchase order fields on safari!!!
+syn-235,2025-12-03,email,enterprise,3,We need recurring tasks when multiple users edit
+syn-236,2026-02-20,slack,mid-market,3,Too many notification emails this week
+syn-237,2025-10-17,survey,startup,2,Too many clicks to create a report this week!!!
+syn-238,2026-02-06,zendesk,smb,4,Tags disappear after save
+syn-239,2025-09-27,survey,startup,4,App freezes when filtering by tags
+syn-240,2026-01-15,email,smb,2,The  help  center  search  doesn't  work  on  the  enterprise  plan
+syn-241,2025-10-25,app_store,consumer,1,need templates for common workflows
+syn-242,2025-12-14,intercom,startup,1,Need templates for common workflows during onboarding
+syn-243,2026-01-30,email,mid-market,2,"Great product, support is fantastic"
+syn-244,2025-12-29,email,smb,5,Pricing feels too expensive for new users
+syn-245,2026-02-09,slack,mid-market,2,I can't find the export button
+syn-246,2026-01-04,slack,startup,4,Offline mode would be helpful since the last update
+syn-247,2025-12-09,survey,startup,3,We need recurring tasks!!!
+syn-248,2025-10-28,survey,mid-market,4,I  keep  getting  an  error  on  the  settings  page
+syn-249,2025-12-16,slack,enterprise,1,hard to understand overage fees when multiple users edit
+syn-250,2025-09-18,zendesk,smb,2,The empty state doesn't explain what to do when multiple users edit!!!
+syn-251,2025-12-02,slack,smb,2,Considering canceling because it's unreliable
+syn-252,2025-11-20,intercom,enterprise,3,Support response was slow!!!
+syn-253,2026-02-15,app_store,smb,3,i don't understand the difference between views
+syn-254,2025-10-29,email,enterprise,5,Push notifications arrive hours late!!!
+syn-255,2026-01-17,intercom,enterprise,2,CSV import mapping keeps resetting since the last update
+syn-256,2025-10-23,email,consumer,5,I  don't  understand  the  difference  between  views  during  onboarding!!!
+syn-257,2025-12-03,app_store,enterprise,2,We need audit logs for compliance
+syn-258,2025-12-11,app_store,mid-market,4,Data  refresh  is  too  infrequent  for  admins!!!
+syn-259,2026-02-24,intercom,smb,2,Docs  are  missing  key  steps  this  week
+syn-260,2025-11-25,slack,startup,1,Dashboard is painfully slow
+syn-261,2025-12-03,email,enterprise,3,Android app is missing key features on the enterprise plan
+syn-262,2025-09-24,slack,mid-market,1,We  couldn't  reach  anyone  during  outage  on  the  enterprise  plan!!!
+syn-263,2026-01-30,app_store,mid-market,3,The report screen is broken and won't load
+syn-264,2026-02-22,survey,startup,5,It is confusing to invite new teammates during onboarding!!!
+syn-265,2026-02-12,zendesk,consumer,1,comments need @mentions after migration
+syn-266,2026-03-04,email,startup,2,Dashboard is painfully slow for admins
+syn-267,2025-09-22,intercom,mid-market,2,Exported data doesn't match dashboard on Safari
+syn-268,2025-11-17,intercom,smb,2,Latency  spikes  during  peak  hours  for  admins
+syn-269,2026-01-22,slack,consumer,2,We need data residency options
+syn-270,2025-12-18,intercom,startup,3,Mobile  app  keeps  logging  me  out
+syn-271,2026-01-01,intercom,enterprise,2,Too many clicks to create a report since the last update
+syn-272,2025-10-13,email,enterprise,4,Docs are missing key steps on Safari
+syn-273,2025-12-22,survey,smb,2,iOS app crashes on launch when multiple users edit
+syn-274,2025-11-29,intercom,consumer,3,Can you add Slack notifications with large datasets
+syn-275,2025-09-14,slack,consumer,1,Hard to understand overage fees in the mobile app!!!
+syn-276,2026-01-06,zendesk,enterprise,4,Please add a lower-tier plan on Safari
+syn-277,2026-03-10,intercom,mid-market,2,Need templates for common workflows
+syn-278,2026-02-22,intercom,enterprise,2,We were charged twice this month on Chrome!!!
+syn-279,2026-01-29,email,startup,4,approval steps are too rigid when multiple users edit
+syn-280,2026-02-03,intercom,consumer,5,Duplicate records are created on import during onboarding
+syn-281,2025-11-26,zendesk,consumer,2,our team adopted this quickly during onboarding
+syn-282,2025-11-05,app_store,startup,3,The save button doesn't do anything
+syn-283,2025-10-15,zendesk,mid-market,1,Need a Jira integration since the last update!!!
+syn-284,2026-01-16,email,startup,3,our team adopted this quickly for new users
+syn-285,2025-09-15,app_store,consumer,5,Webhooks  fail  intermittently  in  production
+syn-286,2026-01-28,survey,enterprise,1,Mobile search doesn't work
+syn-287,2026-02-08,app_store,mid-market,3,Loading the timeline takes more than 30 seconds!!!
+syn-288,2026-02-23,app_store,startup,5,Dashboard is painfully slow on Safari
+syn-289,2025-11-09,slack,smb,2,The settings menu is hard to find this week
+syn-290,2026-01-27,slack,enterprise,5,We need approval workflows
+syn-291,2025-10-08,zendesk,consumer,1,Rollback failed after update!!!
+syn-292,2026-02-19,slack,smb,4,Timezone handling is inconsistent on the enterprise plan
+syn-293,2025-11-21,slack,startup,2,Notifications  stop  working  after  the  latest  update  on  Safari
+syn-294,2025-10-17,slack,mid-market,2,The help center search doesn't work
+syn-295,2026-01-29,survey,mid-market,1,We  need  recurring  tasks
+syn-296,2025-10-09,survey,mid-market,1,We want role-based permissions after migration
+syn-297,2025-09-25,app_store,smb,2,The settings menu is hard to find since the last update
+syn-298,2025-12-28,slack,consumer,4,It is confusing to invite new teammates for new users
+syn-299,2025-12-02,survey,startup,3,Billing page is confusing this week
+syn-300,2025-11-14,app_store,mid-market,3,Add a public API for reporting in production
+syn-301,2025-10-14,zendesk,consumer,1,The page lags when I open large projects!!!
+syn-302,2025-12-27,intercom,startup,1,Rollback failed after update for new users
+syn-303,2026-01-23,zendesk,enterprise,4,Mobile app keeps logging me out
+syn-304,2026-02-24,intercom,startup,5,Please support multi-currency billing when multiple users edit
+syn-305,2025-10-14,email,startup,1,system feels unstable in the mobile app
+syn-306,2026-02-16,app_store,consumer,3,we couldn't reach anyone during outage after migration
+syn-307,2025-10-06,email,startup,1,Docs are missing key steps for admins
+syn-308,2025-12-26,app_store,smb,4,Sync  is  unreliable  across  devices
+syn-309,2025-09-29,intercom,mid-market,4,Too many clicks to create a report on Safari
+syn-310,2026-02-01,intercom,smb,5,We were charged twice this month
+syn-311,2026-01-21,intercom,mid-market,1,We saw multiple outages this week
+syn-312,2025-10-02,intercom,enterprise,2,We need recurring tasks
+syn-313,2026-01-06,slack,enterprise,3,Collaboration feels clunky this week
+syn-314,2025-09-21,zendesk,smb,4,The save button doesn't do anything when multiple users edit
+syn-315,2025-12-25,slack,smb,4,the app crashes when i try to export this week
+syn-316,2025-10-15,intercom,enterprise,5,Rollback failed after update in the mobile app
+syn-317,2026-01-02,slack,smb,3,need  better  notifications  for  edits
+syn-318,2025-10-11,survey,smb,2,Looking at alternatives because of performance for new users
+syn-319,2025-10-18,zendesk,smb,2,Two-factor  auth  looped  me  back  to  login
+syn-320,2025-10-21,zendesk,smb,1,Numbers don't match between pages when multiple users edit
+syn-321,2025-12-28,survey,enterprise,4,This tool saves us hours every week when multiple users edit
+syn-322,2025-12-27,survey,enterprise,2,File upload stalls at 90% after migration
+syn-323,2026-01-26,intercom,startup,3,ios app crashes on launch after migration
+syn-324,2026-02-01,survey,enterprise,2,We need a HubSpot integration
+syn-325,2026-03-10,app_store,consumer,2,The help center search doesn't work for admins!!!
+syn-326,2025-12-05,email,consumer,3,The app crashes when I try to export
+syn-327,2025-12-17,survey,mid-market,3,API docs are outdated
+syn-328,2026-01-18,slack,enterprise,5,Numbers don't match between pages!!!
+syn-329,2025-10-05,intercom,consumer,1,API docs are outdated on Chrome
+syn-330,2026-02-02,zendesk,enterprise,3,It is confusing to invite new teammates on the enterprise plan
+syn-331,2026-02-15,email,consumer,1,support response was slow
+syn-332,2026-01-21,app_store,startup,3,We need audit logs for compliance
+syn-333,2026-02-19,intercom,consumer,4,Need  a  Jira  integration  since  the  last  update
+syn-334,2025-12-28,app_store,startup,1,Mobile app keeps logging me out
+syn-335,2026-02-12,intercom,enterprise,1,I can't find the export button
+syn-336,2026-02-18,app_store,smb,2,Offline mode would be helpful
+syn-337,2025-09-28,zendesk,enterprise,2,I don't understand the difference between views for admins
+syn-338,2025-12-12,email,enterprise,2,The page lags when I open large projects after migration
+syn-339,2025-09-21,email,consumer,5,Data  refresh  is  too  infrequent  during  onboarding!!!
+syn-340,2026-01-09,survey,smb,4,Our team adopted this quickly
+syn-341,2025-11-13,survey,mid-market,1,Mobile search doesn't work!!!
+syn-342,2026-02-21,survey,startup,5,Numbers don't match between pages in the mobile app
+syn-343,2026-02-15,survey,startup,1,We need recurring tasks!!!
+syn-344,2025-09-27,slack,startup,3,I keep getting an error on the settings page
+syn-345,2025-09-26,app_store,startup,1,Too many notification emails since the last update
+syn-346,2025-09-15,intercom,enterprise,2,Too many clicks to create a report in production
+syn-347,2026-02-11,survey,mid-market,4,Timezone handling is inconsistent
+syn-348,2025-11-04,zendesk,startup,1,Please add a lower-tier plan during onboarding
+syn-349,2026-01-27,slack,consumer,2,Charts take too long to render
+syn-350,2025-10-09,slack,mid-market,3,Mobile app keeps logging me out after migration
+syn-351,2025-11-02,app_store,consumer,3,Sync is unreliable across devices!!!
+syn-352,2025-09-28,zendesk,consumer,5,Invoicing lacks purchase order fields on Safari
+syn-353,2025-09-22,slack,consumer,3,Need weekly email reports in production
+syn-354,2026-01-31,app_store,smb,2,support response was slow for our team!!!
+syn-355,2026-01-15,slack,consumer,4,Bulk actions time out for new users!!!
+syn-356,2025-12-04,survey,smb,5,Fast setup and easy to use
+syn-357,2026-01-15,slack,smb,5,Dashboard is painfully slow
+syn-358,2026-02-11,survey,enterprise,4,Invoicing lacks purchase order fields this week!!!
+syn-359,2026-02-02,intercom,mid-market,3,We paused renewal due to missing features this week
+syn-360,2025-12-22,email,mid-market,2,File  upload  stalls  at  90%
+syn-361,2025-12-19,app_store,smb,3,Add a public API for reporting for new users!!!
+syn-362,2025-11-19,zendesk,consumer,5,hard to understand overage fees
+syn-363,2025-10-26,slack,smb,1,Love the new dashboard
+syn-364,2025-11-02,intercom,enterprise,2,Need better notifications for edits!!!
+syn-365,2025-10-27,slack,startup,1,I keep getting an error on the settings page on Chrome
+syn-366,2025-10-17,zendesk,smb,4,Mobile app keeps logging me out in production!!!
+syn-367,2025-09-30,slack,consumer,1,Data loss after migration!!!
+syn-368,2025-12-06,survey,enterprise,4,Search takes forever to return results for new users
+syn-369,2026-02-05,app_store,smb,1,Webhook retries are not documented on Safari
+syn-370,2025-12-15,zendesk,startup,5,Mobile app keeps logging me out after migration
+syn-371,2026-02-28,email,startup,5,iOS app crashes on launch after migration
+syn-372,2025-12-12,zendesk,mid-market,1,Add SSO support for Okta
+syn-373,2025-10-15,zendesk,consumer,5,We need data residency options since the last update
+syn-374,2025-11-22,app_store,smb,2,Too many notification emails during onboarding
+syn-375,2026-02-21,app_store,mid-market,5,funnel view would be helpful in production
+syn-376,2025-10-03,intercom,consumer,5,Charges don't match usage
+syn-377,2026-02-03,app_store,startup,2,Rollback failed after update for our team
+syn-378,2025-10-07,slack,mid-market,5,Permissions are too broad for new users
+syn-379,2025-11-10,app_store,enterprise,2,Push notifications arrive hours late after migration
+syn-380,2025-12-04,survey,startup,1,Timezone handling is inconsistent in production
+syn-381,2025-10-19,zendesk,startup,4,App freezes when filtering by tags for new users
+syn-382,2025-11-01,survey,smb,3,Need better notifications for edits
+syn-383,2026-01-01,zendesk,mid-market,2,Data refresh is too infrequent
+syn-384,2026-02-12,survey,startup,4,We need a HubSpot integration
+syn-385,2026-02-07,slack,consumer,1,we need annual discounts
+syn-386,2025-09-25,app_store,enterprise,2,Mobile app keeps logging me out this week
+syn-387,2025-10-15,zendesk,consumer,5,Need templates for common workflows
+syn-388,2025-12-05,zendesk,enterprise,1,We might churn if this isn't fixed soon
+syn-389,2025-10-28,email,enterprise,1,We were charged twice this month
+syn-390,2025-11-23,email,startup,3,Timezone handling is inconsistent!!!
+syn-391,2025-09-16,email,enterprise,4,Charts take too long to render with large datasets
+syn-392,2026-01-07,zendesk,enterprise,1,Android app is missing key features since the last update!!!
+syn-393,2025-11-24,slack,consumer,3,The UI feels cluttered on Chrome
+syn-394,2025-10-23,email,startup,2,We paused renewal due to missing features in production
+syn-395,2026-02-06,slack,enterprise,2,Need better notifications for edits in the mobile app
+syn-396,2025-09-14,intercom,mid-market,4,Approval steps are too rigid for new users
+syn-397,2025-12-09,intercom,consumer,1,i keep getting an error on the settings page
+syn-398,2026-01-28,slack,startup,4,Data loss after migration
+syn-399,2025-11-03,email,mid-market,5,Login fails with a 500 error
+syn-400,2025-09-23,survey,startup,5,Need a Jira integration on Chrome!!!
+syn-401,2025-10-15,app_store,smb,3,Pricing feels too expensive
+syn-402,2025-11-04,intercom,consumer,1,fast setup and easy to use
+syn-403,2025-10-17,app_store,startup,4,Please add SSO enforcement
+syn-404,2026-03-06,survey,enterprise,3,Timezone handling is inconsistent
+syn-405,2025-12-13,email,consumer,1,Please support multi-currency billing
+syn-406,2025-11-12,app_store,smb,2,we might churn if this isn't fixed soon during onboarding
+syn-407,2026-01-11,app_store,mid-market,2,We might churn if this isn't fixed soon
+syn-408,2025-09-25,survey,consumer,1,invoicing  lacks  purchase  order  fields
+syn-409,2025-11-08,zendesk,consumer,3,The mobile app feels sluggish in production
+syn-410,2025-12-03,slack,mid-market,4,We saw multiple outages this week
+syn-411,2026-01-06,zendesk,consumer,3,the ui feels cluttered on safari
+syn-412,2025-12-08,app_store,startup,3,This tool saves us hours every week after migration
+syn-413,2025-10-22,survey,startup,2,Approval steps are too rigid after migration
+syn-414,2025-11-01,email,smb,4,Offline mode would be helpful with large datasets
+syn-415,2025-11-12,slack,enterprise,4,please add sso enforcement after migration
+syn-416,2025-12-14,slack,consumer,2,We need cohort analysis for new users
+syn-417,2025-10-07,app_store,startup,2,Zapier  triggers  are  delayed  on  Chrome
+syn-418,2026-01-14,app_store,smb,3,we need a hubspot integration after migration
+syn-419,2025-10-14,email,startup,4,We paused renewal due to missing features
+syn-420,2026-02-21,zendesk,mid-market,4,Webhooks fail intermittently
+syn-421,2026-02-20,intercom,smb,5,The onboarding is not clear for admins!!!
+syn-422,2025-10-04,zendesk,mid-market,5,Mobile app keeps logging me out
+syn-423,2025-10-26,app_store,consumer,4,Need a Jira integration in production
+syn-424,2025-10-30,slack,consumer,3,Offline mode would be helpful after migration
+syn-425,2026-03-13,email,mid-market,3,Collaboration feels clunky with large datasets
+syn-426,2025-11-23,app_store,consumer,2,SOC2  report  is  required  on  Safari
+syn-427,2025-09-29,survey,startup,2,Comments disappear after refresh during onboarding
+syn-428,2026-01-03,app_store,consumer,3,Considering canceling because it's unreliable since the last update
+syn-429,2025-09-15,email,startup,2,We couldn't reach anyone during outage!!!
+syn-430,2026-03-11,zendesk,enterprise,2,reports are missing key metrics for new users
+syn-431,2026-03-05,app_store,enterprise,2,Two-factor auth looped me back to login during onboarding
+syn-432,2025-12-06,intercom,enterprise,2,Bulk actions time out
+syn-433,2026-02-17,email,mid-market,4,Rollback failed after update
+syn-434,2025-10-24,email,enterprise,3,Status page didn't show the outage
+syn-435,2025-12-20,intercom,mid-market,3,numbers don't match between pages for our team
+syn-436,2026-02-02,app_store,enterprise,2,I don't understand teh difference between views
+syn-437,2025-12-12,slack,mid-market,5,CSV  import  mapping  keeps  resetting  after  migration
+syn-438,2025-11-21,slack,mid-market,1,I can't find the export button in production
+syn-439,2025-10-26,slack,startup,2,Sync is unreliable across devices!!!
+syn-440,2026-01-31,intercom,consumer,2,Webhook retries are not documented on Safari
+syn-441,2026-01-25,intercom,consumer,3,Automations are limited
+syn-442,2025-11-06,email,mid-market,5,This tool saves us hours every week
+syn-443,2026-03-05,zendesk,enterprise,4,Please add SSO enforcement in production!!!
+syn-444,2026-01-07,intercom,smb,2,Billing page is confusing on Chrome
+syn-445,2025-10-01,intercom,smb,5,Please  add  dark  mode
+syn-446,2026-02-22,zendesk,consumer,1,Docs are missing key steps
+syn-447,2025-10-22,survey,enterprise,5,Too many clicks to create a report since the last update
+syn-448,2025-11-04,app_store,mid-market,5,Tasks are not assigned clearly on Chrome!!!
+syn-449,2025-10-02,survey,smb,5,Automations are limited
+syn-450,2025-11-19,survey,enterprise,1,Fast setup and easy to use during onboarding
+syn-451,2025-12-23,intercom,smb,5,We need data residency options this week
+syn-452,2025-12-27,intercom,consumer,4,Mobile app keeps logging me out in production
+syn-453,2025-10-17,intercom,consumer,3,Billing page is confusing
+syn-454,2026-02-11,zendesk,consumer,1,File upload stalls at 90% with large datasets
+syn-455,2026-02-02,intercom,startup,4,Service was down this morning for our team
+syn-456,2026-03-01,email,startup,3,can you add slack notifications with large datasets!!!
+syn-457,2025-12-02,slack,consumer,2,Please support multi-currency billing with large datasets
+syn-458,2025-11-28,survey,smb,3,"Great product, support is fantastic with large datasets"
+syn-459,2025-11-20,email,mid-market,4,Please add a lower-tier plan on Chrome
+syn-460,2026-02-04,app_store,enterprise,3,loading teh timeline takes more than 30 seconds in production!!!
+syn-461,2026-01-06,email,startup,5,Navigation is inconsistent between pages for our team
+syn-462,2025-09-16,email,smb,1,offline mode would be helpful
+syn-463,2026-03-09,app_store,startup,2,We need recurring tasks on Chrome
+syn-464,2026-01-22,email,startup,5,System  feels  unstable
+syn-465,2025-09-19,app_store,smb,3,The  app  crashes  when  I  try  to  export  for  new  users
+syn-466,2026-03-06,email,smb,2,Fast setup and easy to use for our team
+syn-467,2025-10-08,slack,mid-market,4,Android app is missing key features!!!
+syn-468,2026-02-06,email,consumer,2,Fast setup and easy to use in the mobile app
+syn-469,2026-02-04,slack,consumer,2,Android app is missing key features
+syn-470,2025-12-22,survey,startup,3,reports  are  missing  key  metrics  on  safari
+syn-471,2025-10-09,email,consumer,2,Automations are limited since the last update!!!
+syn-472,2025-10-10,survey,smb,2,"Great product, support is fantastic"
+syn-473,2025-11-28,zendesk,mid-market,2,Data loss after migration this week
+syn-474,2025-11-16,zendesk,startup,4,A calendar view would be amazing
+syn-475,2025-10-12,email,consumer,1,File upload stalls at 90%
+syn-476,2026-03-03,email,startup,5,The empty state doesn't explain what to do for our team
+syn-477,2025-12-28,email,enterprise,5,Loading the timeline takes more than 30 seconds during onboarding
+syn-478,2025-09-16,email,mid-market,4,push notifications arrive hours late
+syn-479,2026-02-18,app_store,smb,2,Docs are missing key steps this week
+syn-480,2025-11-03,email,mid-market,4,The onboarding is not clear for admins!!!
+syn-481,2026-02-04,zendesk,enterprise,4,Service was down this morning
+syn-482,2026-01-21,intercom,consumer,3,Please add SSO enforcement
+syn-483,2025-10-14,slack,startup,4,Two-factor auth looped me back to login for admins!!!
+syn-484,2026-03-01,zendesk,mid-market,1,The help center search doesn't work after migration
+syn-485,2026-03-01,intercom,startup,2,Comments need @mentions for our team
+syn-486,2025-11-17,slack,consumer,3,Zapier triggers are delayed
+syn-487,2025-10-24,intercom,smb,4,Search takes forever to return results
+syn-488,2025-10-08,intercom,enterprise,5,Mobile app keeps logging me out
+syn-489,2025-12-22,app_store,consumer,5,Need custom fields for projects
+syn-490,2025-10-08,zendesk,smb,2,We need approval workflows
+syn-491,2025-11-27,survey,enterprise,3,I keep getting an error on the settings page on Chrome
+syn-492,2026-02-24,app_store,smb,5,Need better notifications for edits
+syn-493,2026-01-28,zendesk,smb,3,Retention view is missing on Chrome
+syn-494,2025-10-27,app_store,startup,4,Data refresh is too infrequent
+syn-495,2025-12-19,app_store,enterprise,2,charts take too long to render on safari
+syn-496,2025-10-12,intercom,smb,3,Considering canceling because it's unreliable during onboarding
+syn-497,2025-10-30,app_store,mid-market,1,Bulk actions time out for admins
+syn-498,2025-11-05,zendesk,mid-market,3,too many notification emails since the last update
+syn-499,2026-02-08,zendesk,enterprise,4,Tags disappear after save in production
+syn-500,2026-02-19,app_store,startup,1,Status page didn't show the outage
+syn-501,2026-01-19,app_store,mid-market,2,The UI feels cluttered!!!
+syn-502,2026-03-10,email,consumer,5,please add sso enforcement with large datasets!!!
+syn-503,2026-01-10,zendesk,enterprise,3,Too many clicks to create a report for new users!!!
+syn-504,2026-01-27,slack,consumer,5,trends chart is confusing this week!!!
+syn-505,2025-11-14,email,mid-market,1,Need templates for common workflows in production
+syn-506,2026-02-05,email,smb,3,We need recurring tasks on Chrome
+syn-507,2026-03-06,intercom,startup,1,We saw multiple outages this week
+syn-508,2025-11-30,slack,enterprise,3,Collaboration feels clunky this week
+syn-509,2025-11-10,survey,enterprise,3,Add SSO support for Okta during onboarding
+syn-510,2025-09-25,slack,enterprise,5,We were charged twice this month
+syn-511,2025-11-30,intercom,consumer,1,Duplicate records are created on import for admins!!!
+syn-512,2025-10-02,intercom,mid-market,2,Sync is unreliable across devices on Chrome
+syn-513,2025-10-19,slack,smb,4,Need templates for common workflows after migration
+syn-514,2025-12-09,email,enterprise,1,comments need @mentions after migration
+syn-515,2025-12-22,slack,startup,4,Comments need @mentions
+syn-516,2025-11-27,zendesk,smb,2,Data loss after migration on Chrome
+syn-517,2026-02-06,slack,startup,4,Mobile app keeps logging me out for our team
+syn-518,2025-11-25,email,enterprise,5,We need better onboarding help for new users
+syn-519,2026-03-04,email,startup,3,Timezone  handling  is  inconsistent
+syn-520,2026-02-19,zendesk,startup,1,the empty state doesn't explain what to do
+syn-521,2025-10-18,slack,smb,4,We need data residency options in production!!!
+syn-522,2025-11-12,email,mid-market,5,Too  many  notification  emails  this  week
+syn-523,2026-01-01,app_store,mid-market,5,bulk actions time out
+syn-524,2025-09-26,survey,smb,2,Looking at alternatives because of performance
+syn-525,2025-10-12,zendesk,startup,4,We might churn if this isn't fixed soon with large datasets!!!
+syn-526,2026-02-28,slack,smb,1,We saw multiple outages this week
+syn-527,2025-12-06,slack,startup,4,The page lags when I open large projects for admins
+syn-528,2026-03-03,intercom,consumer,3,We might churn if this isn't fixed soon during onboarding
+syn-529,2025-09-27,email,startup,4,We  need  better  onboarding  help
+syn-530,2025-12-23,email,enterprise,1,Our team adopted this quickly
+syn-531,2026-03-05,intercom,consumer,1,Please add dark mode for new users
+syn-532,2026-02-11,intercom,consumer,2,File upload stalls at 90%
+syn-533,2026-01-25,app_store,smb,4,Status page didn't show the outage
+syn-534,2025-12-21,app_store,mid-market,1,Need custom fields for projects
+syn-535,2026-02-24,survey,mid-market,5,Considering canceling because it's unreliable in production
+syn-536,2026-01-06,intercom,enterprise,1,We saw multiple outages this week
+syn-537,2025-09-24,survey,smb,2,Add SSO support for Okta!!!
+syn-538,2026-02-24,email,mid-market,1,Funnel view would be helpful for new users
+syn-539,2025-09-20,app_store,startup,1,Status page didn't show the outage
+syn-540,2025-10-23,intercom,startup,2,We want role-based permissions in production
+syn-541,2026-01-24,zendesk,enterprise,2,soc2 report is required
+syn-542,2026-03-09,intercom,smb,1,Data sync failed and now it's stuck during onboarding
+syn-543,2025-09-21,email,mid-market,5,Retention view is missing
+syn-544,2026-01-10,slack,mid-market,1,Love the new dashboard this week!!!
+syn-545,2026-02-25,intercom,enterprise,4,Need a Jira integration!!!
+syn-546,2025-12-20,intercom,consumer,5,Love the new dashboard
+syn-547,2026-02-11,app_store,mid-market,4,Android app is missing key features
+syn-548,2025-10-03,email,startup,2,we need a hubspot integration for admins
+syn-549,2025-09-17,survey,mid-market,2,Two-factor auth looped me back to login for our team
+syn-550,2026-01-26,slack,startup,5,Offline  mode  would  be  helpful  for  admins
+syn-551,2025-10-06,app_store,consumer,5,Add SSO support for Okta for our team
+syn-552,2025-09-19,survey,startup,2,The analytics view is excellent
+syn-553,2025-11-17,intercom,enterprise,1,Need a Jira integration in production
+syn-554,2025-10-13,email,smb,4,Webhooks fail intermittently!!!
+syn-555,2025-12-07,zendesk,enterprise,4,Please add a lower-tier plan on the enterprise plan!!!
+syn-556,2026-01-23,slack,smb,3,Duplicate records are created on import
+syn-557,2025-11-26,zendesk,smb,2,please add a lower-tier plan on safari
+syn-558,2026-01-14,intercom,startup,5,We need data residency options with large datasets
+syn-559,2026-01-09,app_store,startup,5,Timezone handling is inconsistent when multiple users edit!!!
+syn-560,2025-11-13,slack,consumer,1,Fast  setup  and  easy  to  use
+syn-561,2025-10-22,intercom,startup,2,We need better onboarding help with large datasets
+syn-562,2025-11-16,email,consumer,1,Android app is missing key features on Chrome!!!
+syn-563,2025-11-15,slack,enterprise,1,Can't bulk archive projects
+syn-564,2025-10-17,zendesk,enterprise,5,Status page didn't show the outage for our team
+syn-565,2025-12-05,app_store,startup,5,Need  weekly  email  reports
+syn-566,2025-12-18,zendesk,consumer,1,App freezes when filtering by tags on Chrome!!!
+syn-567,2026-01-04,email,startup,3,Tags disappear after save
+syn-568,2025-09-21,email,smb,4,search takes forever to return results for admins
+syn-569,2025-11-16,intercom,enterprise,4,Too many notification emails
+syn-570,2026-01-20,email,enterprise,3,Zapier triggers are delayed
+syn-571,2026-01-24,intercom,enterprise,2,We  need  better  onboarding  help
+syn-572,2025-10-24,survey,startup,3,Funnel view would be helpful on Chrome
+syn-573,2026-02-04,app_store,smb,4,Android app is missing key features in the mobile app
+syn-574,2025-09-24,zendesk,mid-market,2,Webhooks fail intermittently
+syn-575,2026-03-05,slack,smb,3,It is confusing to invite new teammates
+syn-576,2026-02-04,survey,smb,2,android app is missing key features this week!!!
+syn-577,2025-10-18,slack,mid-market,5,Comments disappear after refresh
+syn-578,2025-12-25,intercom,startup,5,automations are limited
+syn-579,2026-01-01,zendesk,enterprise,1,The analytics view is excellent in production
+syn-580,2026-02-27,slack,smb,4,We need recurring tasks
+syn-581,2025-11-19,email,enterprise,2,Offline mode would be helpful
+syn-582,2025-11-27,zendesk,consumer,5,Can't bulk archive projects
+syn-583,2025-10-13,survey,enterprise,1,A calendar view would be amazing for admins
+syn-584,2025-12-06,app_store,consumer,4,Docs are missing key steps for new users
+syn-585,2026-03-13,zendesk,smb,3,Bulk  actions  time  out
+syn-586,2026-01-10,intercom,enterprise,3,Duplicate records are created on import
+syn-587,2025-11-12,slack,enterprise,3,Duplicate records are created on import in production
+syn-588,2026-01-03,app_store,startup,3,notifications stop working after the latest update for our team
+syn-589,2026-02-17,email,mid-market,5,Bulk actions time out on Chrome
+syn-590,2026-02-17,email,consumer,3,Retention view is missing when multiple users edit
+syn-591,2026-02-15,zendesk,mid-market,5,Mobile app keeps logging me out in the mobile app
+syn-592,2025-10-23,slack,enterprise,4,"Great product, support is fantastic"
+syn-593,2025-11-20,email,consumer,3,We need recurring tasks this week
+syn-594,2026-02-09,zendesk,mid-market,1,zapier triggers are delayed when multiple users edit
+syn-595,2025-09-26,email,consumer,1,Support  response  was  slow  with  large  datasets
+syn-596,2025-10-10,zendesk,consumer,2,Duplicate records are created on import
+syn-597,2026-01-31,email,consumer,2,We need a HubSpot integration this week
+syn-598,2026-01-29,email,enterprise,1,We need bulk editing for tasks
+syn-599,2026-01-18,email,mid-market,4,Hard to understand overage fees after migration
+syn-600,2026-03-03,intercom,smb,4,The settings menu is hard to find on the enterprise plan
+syn-601,2025-11-29,app_store,startup,2,I don't understand the difference between views after migration
+syn-602,2025-12-02,survey,consumer,1,Need custom fields for projects!!!
+syn-603,2026-02-25,app_store,mid-market,3,I can't find the export button on Safari!!!
+syn-604,2025-10-13,app_store,startup,3,We were charged twice this month when multiple users edit
+syn-605,2026-02-10,app_store,startup,4,tags disappear after save
+syn-606,2026-01-27,survey,consumer,3,Our  team  adopted  this  quickly
+syn-607,2025-11-14,zendesk,smb,4,Android app is missing key features
+syn-608,2025-11-23,intercom,startup,4,tags disappear after save in production
+syn-609,2025-09-14,zendesk,startup,4,Retention view is missing for admins
+syn-610,2025-09-19,email,consumer,4,Android app is missing key features!!!
+syn-611,2025-10-07,slack,smb,3,Tags disappear after save
+syn-612,2025-10-04,app_store,startup,1,Reports  are  missing  key  metrics  for  our  team
+syn-613,2025-12-24,email,enterprise,1,Docs are missing key steps!!!
+syn-614,2025-11-02,survey,smb,1,We need audit logs for compliance for our team!!!
+syn-615,2026-02-16,slack,mid-market,3,Tags disappear after save in production
+syn-616,2026-01-21,survey,enterprise,5,Tags disappear after save
+syn-617,2026-02-18,slack,consumer,1,Charges don't match usage in the mobile app
+syn-618,2025-12-26,email,smb,4,We  need  cohort  analysis  with  large  datasets
+syn-619,2026-03-09,slack,consumer,2,Exported data doesn't match dashboard in the mobile app
+syn-620,2025-10-07,survey,consumer,1,Timezone handling is inconsistent
+syn-621,2026-02-25,slack,mid-market,4,Please add a lower-tier plan since the last update
+syn-622,2026-01-23,intercom,mid-market,3,Looking at alternatives because of performance
+syn-623,2026-03-06,app_store,smb,5,Can't bulk archive projects during onboarding
+syn-624,2025-10-10,app_store,enterprise,4,Need  a  Jira  integration!!!
+syn-625,2026-02-11,email,consumer,5,Tasks are not assigned clearly
+syn-626,2025-10-15,slack,startup,2,If the outage happens again we will leave!!!
+syn-627,2026-02-27,survey,consumer,3,We couldn't reach anyone during outage this week
+syn-628,2025-12-11,survey,smb,3,The settings menu is hard to find for admins
+syn-629,2026-01-11,app_store,consumer,4,Data sync failed and now it's stuck on Safari
+syn-630,2026-03-11,survey,smb,3,Please add SSO enforcement
+syn-631,2025-09-30,survey,enterprise,3,Can you add Slack notifications when multiple users edit
+syn-632,2026-02-16,zendesk,smb,5,Need custom fields for projects during onboarding
+syn-633,2026-02-28,slack,mid-market,4,We  want  role-based  permissions  on  Safari
+syn-634,2025-09-28,zendesk,consumer,4,mobile app keeps logging me out on chrome
+syn-635,2026-01-22,intercom,startup,3,Funnel view would be helpful on Safari
+syn-636,2025-10-22,slack,consumer,2,Salesforce sync is incomplete
+syn-637,2026-02-03,intercom,smb,2,Need custom fields for projects on Safari!!!
+syn-638,2026-02-11,zendesk,mid-market,2,It is confusing to invite new teammates
+syn-639,2025-12-31,slack,mid-market,4,Looking at alternatives because of performance
+syn-640,2025-10-15,slack,startup,1,Salesforce sync is incomplete
+syn-641,2025-11-25,slack,consumer,3,Two-factor auth looped me back to login in production
+syn-642,2025-09-23,email,enterprise,1,We need bulk editing for tasks for our team
+syn-643,2025-10-21,intercom,consumer,2,We paused renewal due to missing features
+syn-644,2026-02-05,app_store,enterprise,3,We might churn if this isn't fixed soon in production!!!
+syn-645,2026-01-05,email,smb,5,The page lags when I open large projects when multiple users edit
+syn-646,2025-09-26,slack,startup,1,Funnel view would be helpful
+syn-647,2025-11-07,intercom,startup,3,We need annual discounts this week
+syn-648,2025-12-31,zendesk,mid-market,5,Data refresh is too infrequent when multiple users edit!!!
+syn-649,2025-10-18,zendesk,startup,1,We paused renewal due to missing features
+syn-650,2025-12-03,app_store,consumer,1,The analytics view is excellent!!!
+syn-651,2025-10-12,slack,enterprise,3,Exported data doesn't match dashboard for admins
+syn-652,2025-10-19,zendesk,mid-market,1,File upload stalls at 90%
+syn-653,2026-01-07,zendesk,mid-market,4,Please  add  SSO  enforcement
+syn-654,2026-02-11,app_store,startup,4,Please add dark mode
+syn-655,2025-11-12,app_store,consumer,5,We need data residency options on Chrome
+syn-656,2026-03-03,email,smb,4,Support response was slow
+syn-657,2025-11-14,survey,enterprise,4,Our  team  adopted  this  quickly
+syn-658,2025-10-19,intercom,consumer,1,Permissions are too broad
+syn-659,2025-12-13,app_store,consumer,1,Charts take too long to render during onboarding
+syn-660,2025-11-27,slack,smb,3,I  keep  getting  an  error  on  the  settings  page
+syn-661,2026-01-25,intercom,consumer,3,Can't bulk archive projects
+syn-662,2025-11-30,slack,consumer,4,I don't understand the difference between views for our team!!!
+syn-663,2025-12-26,intercom,mid-market,2,We need data residency options
+syn-664,2026-02-04,slack,mid-market,4,login fails with a 500 error for our team
+syn-665,2025-09-15,survey,startup,4,Billing page is confusing for admins!!!
+syn-666,2026-02-15,slack,startup,4,Two-factor auth looped me back to login since the last update
+syn-667,2025-10-08,slack,startup,2,Tags disappear after save for new users!!!
+syn-668,2025-11-12,intercom,startup,5,Charts take too long to render after migration!!!
+syn-669,2025-11-04,zendesk,consumer,3,Collaboration feels clunky
+syn-670,2025-09-27,slack,smb,4,Approval steps are too rigid
+syn-671,2026-02-16,survey,startup,3,Slack integration stopped posting on Safari!!!
+syn-672,2025-11-05,intercom,enterprise,3,"Great product, support is fantastic for our team"
+syn-673,2026-03-02,email,smb,2,Support response was slow
+syn-674,2026-02-14,email,consumer,1,It is confusing to invite new teammates
+syn-675,2025-11-20,email,startup,1,Charts take too long to render on Chrome
+syn-676,2026-01-10,survey,smb,3,Offline mode would be helpful when multiple users edit
+syn-677,2025-10-29,survey,mid-market,2,API docs are outdated on Safari
+syn-678,2026-03-06,survey,mid-market,1,The help center search doesn't work
+syn-679,2025-09-25,slack,mid-market,5,we need bulk editing for tasks during onboarding
+syn-680,2025-12-23,app_store,enterprise,3,Charts take too long to render
+syn-681,2025-09-16,app_store,startup,2,Offline mode would be helpful on Chrome
+syn-682,2025-10-26,app_store,mid-market,1,We need audit logs for compliance in production
+syn-683,2025-12-26,slack,startup,5,We need data residency options on Chrome
+syn-684,2026-02-10,survey,smb,5,it is confusing to invite new teammates
+syn-685,2025-10-04,slack,consumer,5,Two-factor auth looped me back to login since the last update
+syn-686,2025-10-31,slack,mid-market,1,This tool saves us hours every week on Chrome
+syn-687,2025-11-28,intercom,enterprise,1,trends chart is confusing when multiple users edit
+syn-688,2026-01-05,email,startup,4,We couldn't reach anyone during outage for admins
+syn-689,2025-11-16,zendesk,consumer,5,Can't bulk archive projects
+syn-690,2025-10-10,survey,enterprise,1,Too many clicks to create a report for our team
+syn-691,2026-03-06,zendesk,mid-market,5,Need better notifications for edits for new users
+syn-692,2026-03-13,intercom,consumer,3,Support response was slow
+syn-693,2025-10-09,zendesk,mid-market,5,Please add dark mode after migration
+syn-694,2025-12-04,zendesk,startup,3,Can't bulk archive projects!!!
+syn-695,2025-12-24,email,enterprise,5,The mobile app feels sluggish
+syn-696,2025-11-12,email,enterprise,1,Can you add Slack notifications
+syn-697,2025-10-28,email,smb,4,Need a Jira integration since the last update
+syn-698,2025-12-06,app_store,enterprise,1,the mobile app feels sluggish
+syn-699,2026-02-26,email,smb,2,The UI feels cluttered this week
+syn-700,2026-02-11,intercom,mid-market,2,The app crashes when I try to export on the enterprise plan
+syn-701,2025-11-29,intercom,startup,1,the analytics view is excellent for new users!!!
+syn-702,2025-12-26,email,startup,4,We couldn't reach anyone during outage
+syn-703,2025-11-25,email,startup,1,Add a public API for reporting this week
+syn-704,2025-11-10,app_store,consumer,3,Two-factor  auth  looped  me  back  to  login
+syn-705,2025-10-28,email,enterprise,3,Sync is unreliable across devices
+syn-706,2026-01-19,email,consumer,3,Please support multi-currency billing
+syn-707,2026-01-19,survey,consumer,3,Need weekly email reports with large datasets
+syn-708,2025-10-22,slack,startup,4,the report screen is broken and won't load!!!
+syn-709,2025-12-07,email,smb,4,we need bulk editing for tasks when multiple users edit
+syn-710,2026-01-01,slack,smb,2,Need  a  Jira  integration  in  production
+syn-711,2025-11-07,slack,consumer,2,Add  SSO  support  for  Okta
+syn-712,2026-01-29,email,mid-market,5,Login fails with a 500 error!!!
+syn-713,2026-01-02,zendesk,enterprise,5,API docs are outdated on Safari
+syn-714,2025-12-21,survey,startup,3,We  paused  renewal  due  to  missing  features
+syn-715,2025-11-26,email,startup,3,The  UI  feels  cluttered  in  production!!!
+syn-716,2025-09-18,survey,enterprise,2,The save button doesn't do anything on the enterprise plan
+syn-717,2025-10-13,slack,smb,3,We need annual discounts on the enterprise plan!!!
+syn-718,2026-02-23,email,consumer,4,Love the new dashboard in production
+syn-719,2025-09-17,intercom,mid-market,1,The empty state doesn't explain what to do on the enterprise plan
+syn-720,2025-12-06,survey,enterprise,5,we  need  recurring  tasks  on  chrome!!!
+syn-721,2025-11-24,email,consumer,1,We couldn't reach anyone during outage
+syn-722,2026-02-15,intercom,consumer,1,Need weekly email reports
+syn-723,2026-01-10,zendesk,enterprise,1,We need annual discounts
+syn-724,2026-02-04,zendesk,startup,3,Android app is missing key features for new users
+syn-725,2025-10-21,intercom,startup,3,we need cohort analysis for our team
+syn-726,2025-09-17,survey,consumer,3,Invoicing lacks purchase order fields!!!
+syn-727,2026-03-13,slack,mid-market,2,Trends chart is confusing in production
+syn-728,2026-01-20,survey,mid-market,1,Need templates for common workflows for admins
+syn-729,2025-12-11,intercom,enterprise,2,Comments need @mentions for our team!!!
+syn-730,2026-03-08,zendesk,smb,1,Charges don't match usage in the mobile app
+syn-731,2025-12-09,app_store,mid-market,5,The report screen is broken and won't load with large datasets
+syn-732,2025-10-11,survey,mid-market,1,Support response was slow this week
+syn-733,2025-11-03,email,startup,2,Charges don't match usage!!!
+syn-734,2025-11-03,app_store,startup,5,Need custom fields for projects
+syn-735,2025-10-16,survey,consumer,1,Approval steps are too rigid in production
+syn-736,2025-12-07,email,mid-market,3,Invoicing lacks purchase order fields
+syn-737,2025-11-02,email,smb,4,We  paused  renewal  due  to  missing  features  with  large  datasets
+syn-738,2026-01-13,app_store,enterprise,3,Can't bulk archive projects in production
+syn-739,2026-02-16,intercom,enterprise,3,Add SSO support for Okta
+syn-740,2026-01-02,zendesk,consumer,2,Charts take too long to render since the last update
+syn-741,2025-10-16,slack,enterprise,4,Considering canceling because it's unreliable
+syn-742,2025-11-14,slack,startup,3,Push notifications arrive hours late on Safari
+syn-743,2025-10-22,intercom,smb,2,We want role-based permissions
+syn-744,2025-11-30,slack,consumer,3,Android app is missing key features
+syn-745,2025-10-03,email,consumer,5,Trends chart is confusing with large datasets
+syn-746,2025-11-18,slack,smb,1,data loss after migration during onboarding
+syn-747,2025-12-05,app_store,mid-market,2,API docs are outdated!!!
+syn-748,2025-12-03,zendesk,enterprise,2,We need data residency options for our team!!!
+syn-749,2025-12-24,survey,startup,2,The help center search doesn't work
+syn-750,2026-02-25,survey,consumer,2,we need data residency options on safari
+syn-751,2025-11-17,app_store,smb,4,Trends chart is confusing
+syn-752,2025-10-19,intercom,startup,1,Salesforce sync is incomplete after migration
+syn-753,2026-01-17,survey,startup,5,"great product, support is fantastic on chrome"
+syn-754,2026-01-19,email,enterprise,4,The settings menu is hard to find on the enterprise plan
+syn-755,2026-01-23,survey,enterprise,1,I keep getting an error on the settings page
+syn-756,2026-01-10,slack,startup,2,considering canceling because it's unreliable
+syn-757,2025-12-03,zendesk,enterprise,1,Numbers don't match between pages
+syn-758,2025-09-16,intercom,consumer,1,We might churn if this isn't fixed soon this week!!!
+syn-759,2026-01-09,app_store,mid-market,2,Status page didn't show the outage for our team!!!
+syn-760,2026-02-17,slack,mid-market,2,Please add dark mode for our team
+syn-761,2025-10-26,survey,startup,1,Latency spikes during peak hours when multiple users edit
+syn-762,2026-01-16,intercom,smb,5,"great product, support is fantastic in production"
+syn-763,2025-10-27,email,mid-market,3,Comments need @mentions since the last update
+syn-764,2025-12-18,zendesk,smb,4,The settings menu is hard to find
+syn-765,2025-09-14,intercom,mid-market,1,We want role-based permissions after migration
+syn-766,2025-12-28,zendesk,mid-market,4,navigation is inconsistent between pages during onboarding
+syn-767,2026-01-01,app_store,enterprise,5,Pricing feels too expensive on Safari
+syn-768,2026-02-28,slack,mid-market,2,Docs are missing key steps
+syn-769,2026-02-28,slack,mid-market,2,System feels unstable for admins!!!
+syn-770,2025-11-14,app_store,mid-market,2,Mobile  app  keeps  logging  me  out  for  new  users
+syn-771,2025-11-10,intercom,smb,4,The analytics view is excellent since the last update
+syn-772,2025-11-10,intercom,startup,4,We saw multiple outages this week during onboarding
+syn-773,2025-12-31,survey,consumer,5,Add SSO support for Okta this week
+syn-774,2025-11-05,slack,smb,4,Duplicate  records  are  created  on  import  on  Safari
+syn-775,2025-10-14,intercom,startup,1,Data loss after migration
+syn-776,2025-12-14,email,startup,3,I don't understand the difference between views
+syn-777,2025-10-03,slack,enterprise,2,latency spikes during peak hours
+syn-778,2026-03-10,intercom,enterprise,4,We paused renewal due to missing features on Chrome
+syn-779,2026-01-08,slack,smb,5,Status page didn't show the outage on the enterprise plan
+syn-780,2025-10-18,app_store,mid-market,3,System feels unstable during onboarding
+syn-781,2025-09-16,survey,consumer,4,we  were  charged  twice  this  month
+syn-782,2025-11-18,email,mid-market,2,SOC2 report is required in production
+syn-783,2025-11-21,slack,consumer,1,Pricing feels too expensive
+syn-784,2025-09-22,intercom,enterprise,1,API docs are outdated during onboarding
+syn-785,2025-12-07,email,consumer,3,Considering canceling because it's unreliable!!!
+syn-786,2025-12-23,zendesk,smb,4,Data refresh is too infrequent
+syn-787,2025-12-01,slack,mid-market,1,system feels unstable in production
+syn-788,2025-11-12,email,startup,2,The UI feels cluttered on Safari
+syn-789,2026-01-13,email,startup,4,PDF export produces a blank file in production
+syn-790,2025-12-28,email,mid-market,2,We want role-based permissions for admins
+syn-791,2026-01-29,survey,enterprise,4,The page lags when I open large projects on the enterprise plan
+syn-792,2026-03-06,zendesk,smb,4,"great product, support is fantastic with large datasets"
+syn-793,2025-10-28,slack,startup,1,We might churn if this isn't fixed soon
+syn-794,2025-12-06,slack,consumer,4,Retention view is missing after migration
+syn-795,2026-02-12,email,smb,2,"Great product, support is fantastic in teh mobile app"
+syn-796,2025-11-25,app_store,smb,2,Funnel view would be helpful for our team
+syn-797,2026-01-16,survey,startup,2,Love the new dashboard for new users
+syn-798,2025-11-05,slack,enterprise,3,permissions are too broad
+syn-799,2026-01-19,slack,mid-market,1,Timezone handling is inconsistent on Safari!!!
+syn-800,2026-03-08,email,startup,3,CSV import mapping keeps resetting
+syn-801,2025-09-16,zendesk,consumer,4,The help center search doesn't work
+syn-802,2025-11-16,slack,mid-market,5,I can't find the export button with large datasets
+syn-803,2025-09-28,intercom,smb,5,Push notifications arrive hours late!!!
+syn-804,2025-11-12,zendesk,enterprise,1,i can't find the export button during onboarding
+syn-805,2025-11-08,app_store,consumer,2,trends chart is confusing this week
+syn-806,2025-09-28,survey,smb,4,Rollback failed after update
+syn-807,2026-01-02,slack,enterprise,5,Comments need @mentions on the enterprise plan!!!
+syn-808,2025-10-27,zendesk,startup,1,salesforce sync is incomplete on chrome
+syn-809,2025-10-27,slack,enterprise,2,system feels unstable
+syn-810,2026-03-03,zendesk,consumer,2,I can't find the export button!!!
+syn-811,2025-10-25,zendesk,startup,1,api docs are outdated when multiple users edit!!!
+syn-812,2025-11-08,slack,smb,5,This tool saves us hours every week for new users
+syn-813,2026-02-05,app_store,mid-market,2,need  better  notifications  for  edits  since  the  last  update
+syn-814,2026-01-31,survey,startup,1,Please add a lower-tier plan on Safari!!!
+syn-815,2025-09-16,slack,mid-market,3,If the outage happens again we will leave!!!
+syn-816,2026-01-09,intercom,smb,1,Salesforce sync is incomplete
+syn-817,2026-01-15,app_store,enterprise,1,The UI feels cluttered in production
+syn-818,2025-10-14,survey,enterprise,5,We saw multiple outages this week on the enterprise plan!!!
+syn-819,2025-12-04,zendesk,smb,5,Tasks are not assigned clearly in the mobile app
+syn-820,2026-01-04,intercom,smb,2,data loss after migration in the mobile app
+syn-821,2026-01-14,app_store,enterprise,3,The help center search doesn't work in production
+syn-822,2025-10-17,intercom,enterprise,3,Docs  are  missing  key  steps!!!
+syn-823,2025-11-02,slack,consumer,1,Duplicate records are created on import
+syn-824,2025-12-15,zendesk,consumer,5,Service was down this morning
+syn-825,2026-02-22,app_store,mid-market,5,File upload stalls at 90% this week
+syn-826,2026-02-11,app_store,smb,4,Comments need @mentions during onboarding
+syn-827,2025-09-30,email,enterprise,4,Please add SSO enforcement on Safari
+syn-828,2026-01-25,survey,smb,1,duplicate records are created on import after migration
+syn-829,2026-03-12,zendesk,smb,2,I don't understand the difference between views on the enterprise plan
+syn-830,2025-11-21,slack,startup,2,Data refresh is too infrequent in production
+syn-831,2025-11-26,slack,smb,1,Android app is missing key features!!!
+syn-832,2025-11-07,slack,mid-market,3,slack integration stopped posting
+syn-833,2026-03-08,zendesk,mid-market,3,system feels unstable
+syn-834,2025-12-29,app_store,startup,1,Login fails with a 500 error when multiple users edit
+syn-835,2026-01-05,slack,mid-market,4,We couldn't reach anyone during outage
+syn-836,2025-10-13,slack,mid-market,2,Hard to understand overage fees
+syn-837,2026-02-18,intercom,startup,4,I can't find the export button in the mobile app
+syn-838,2026-01-04,app_store,smb,3,Permissions are too broad during onboarding
+syn-839,2025-11-13,app_store,consumer,1,We couldn't reach anyone during outage for our team!!!
+syn-840,2025-10-23,zendesk,smb,3,we  couldn't  reach  anyone  during  outage  for  admins
+syn-841,2025-12-05,intercom,enterprise,2,Tasks are not assigned clearly
+syn-842,2025-10-25,email,smb,3,It  is  confusing  to  invite  new  teammates  on  Chrome
+syn-843,2025-10-21,app_store,smb,4,Timezone handling is inconsistent this week
+syn-844,2026-01-02,slack,mid-market,3,I don't understand the difference between views during onboarding
+syn-845,2026-02-22,zendesk,startup,5,File upload stalls at 90% on Safari
+syn-846,2026-01-17,email,enterprise,5,System feels unstable
+syn-847,2025-10-23,intercom,mid-market,2,Need templates for common workflows
+syn-848,2026-02-28,slack,mid-market,2,Charts take too long to render for our team
+syn-849,2025-10-24,app_store,mid-market,4,It is confusing to invite new teammates
+syn-850,2026-01-01,zendesk,smb,1,Please add SSO enforcement!!!
+syn-851,2025-11-20,zendesk,smb,3,I don't understand the difference between views
+syn-852,2025-11-07,zendesk,startup,2,we were charged twice this month since the last update
+syn-853,2025-12-03,slack,consumer,2,Slack integration stopped posting on Safari!!!
+syn-854,2026-02-06,slack,enterprise,5,A calendar view would be amazing since the last update
+syn-855,2026-01-09,intercom,smb,2,I  don't  understand  the  difference  between  views  on  the  enterprise  plan
+syn-856,2025-10-20,survey,mid-market,3,the app crashes when i try to export
+syn-857,2026-03-02,intercom,consumer,3,Funnel  view  would  be  helpful  for  our  team
+syn-858,2025-12-05,zendesk,smb,3,The UI feels cluttered!!!
+syn-859,2026-02-15,app_store,smb,1,Our team adopted this quickly on Safari!!!
+syn-860,2025-10-11,zendesk,startup,2,Reports are missing key metrics on the enterprise plan
+syn-861,2026-01-05,slack,enterprise,1,We need data residency options!!!
+syn-862,2026-02-24,intercom,consumer,4,Offline mode would be helpful this week
+syn-863,2025-11-28,email,smb,2,We might churn if this isn't fixed soon this week
+syn-864,2026-02-20,email,startup,5,The analytics view is excellent for admins
+syn-865,2026-02-13,intercom,smb,3,Our team adopted this quickly in production
+syn-866,2026-01-15,intercom,mid-market,1,Android app is missing key features when multiple users edit
+syn-867,2025-10-16,intercom,startup,5,push notifications arrive hours late
+syn-868,2026-01-26,survey,mid-market,5,Need a Jira integration this week!!!
+syn-869,2026-02-26,slack,enterprise,5,soc2 report is required in production
+syn-870,2026-01-06,email,consumer,3,Webhook retries are not documented during onboarding
+syn-871,2026-01-18,survey,consumer,1,The analytics view is excellent!!!
+syn-872,2025-11-11,app_store,startup,4,the analytics view is excellent on safari
+syn-873,2025-10-10,app_store,enterprise,2,need  a  jira  integration
+syn-874,2026-01-21,slack,enterprise,2,Permissions are too broad on the enterprise plan!!!
+syn-875,2025-12-23,intercom,smb,1,Considering  canceling  because  it's  unreliable
+syn-876,2026-02-08,slack,enterprise,3,Too many notification emails during onboarding
+syn-877,2026-03-04,app_store,mid-market,2,We need better onboarding help with large datasets!!!
+syn-878,2026-01-31,email,consumer,5,We need recurring tasks
+syn-879,2025-09-20,survey,mid-market,2,Funnel view would be helpful
+syn-880,2026-02-19,survey,enterprise,4,A calendar view would be amazing for admins!!!
+syn-881,2025-11-16,app_store,startup,3,Exported  data  doesn't  match  dashboard
+syn-882,2025-11-29,email,mid-market,4,Approval steps are too rigid
+syn-883,2026-01-05,slack,enterprise,5,Need better notifications for edits
+syn-884,2025-10-19,survey,enterprise,2,loading the timeline takes more than 30 seconds
+syn-885,2026-02-14,intercom,mid-market,1,Rollback failed after update on the enterprise plan
+syn-886,2025-09-15,slack,startup,1,Rollback failed after update during onboarding
+syn-887,2025-10-11,survey,enterprise,3,If the outage happens again we will leave this week!!!
+syn-888,2025-10-02,zendesk,enterprise,2,The help center search doesn't work since the last update
+syn-889,2026-01-06,zendesk,enterprise,1,Add SSO support for Okta in the mobile app
+syn-890,2025-10-27,slack,mid-market,4,Docs are missing key steps
+syn-891,2025-12-21,slack,smb,1,Tasks are not assigned clearly when multiple users edit!!!
+syn-892,2026-01-05,email,enterprise,4,Push notifications arrive hours late
+syn-893,2026-01-30,email,startup,2,Offline mode would be helpful after migration
+syn-894,2026-03-09,app_store,smb,5,we need approval workflows
+syn-895,2025-10-31,app_store,enterprise,2,The empty state doesn't explain what to do
+syn-896,2025-09-18,slack,startup,3,Can't bulk archive projects for new users
+syn-897,2025-10-05,email,enterprise,4,The onboarding is not clear
+syn-898,2025-11-13,intercom,smb,4,Bulk actions time out
+syn-899,2025-12-25,survey,mid-market,1,The help center search doesn't work in production
+syn-900,2025-12-22,app_store,mid-market,5,Support response was slow this week
+syn-901,2026-02-09,slack,startup,2,We couldn't reach anyone during outage during onboarding
+syn-902,2025-10-17,survey,smb,5,sync is unreliable across devices during onboarding
+syn-903,2025-10-25,intercom,consumer,4,We  need  a  HubSpot  integration  on  teh  enterprise  plan
+syn-904,2026-01-16,app_store,mid-market,5,The report screen is broken and won't load
+syn-905,2026-02-05,slack,enterprise,5,Our team adopted this quickly
+syn-906,2025-11-07,app_store,mid-market,4,The  onboarding  is  not  clear  after  migration
+syn-907,2025-11-26,survey,smb,4,The empty state doesn't explain what to do
+syn-908,2025-12-16,app_store,startup,5,Webhooks fail intermittently this week
+syn-909,2025-11-02,zendesk,mid-market,3,the  report  screen  is  broken  and  won't  load  in  the  mobile  app
+syn-910,2025-11-10,zendesk,enterprise,3,Too many clicks to create a report this week
+syn-911,2026-01-28,zendesk,smb,4,SOC2 report is required
+syn-912,2026-01-03,app_store,consumer,1,Navigation is inconsistent between pages since the last update
+syn-913,2026-03-05,email,smb,5,data loss after migration in production
+syn-914,2026-02-12,zendesk,smb,4,Docs are missing key steps
+syn-915,2025-12-22,slack,enterprise,3,We need a HubSpot integration since the last update
+syn-916,2025-10-30,zendesk,enterprise,5,Hard to understand overage fees in production
+syn-917,2025-09-20,survey,smb,3,We paused renewal due to missing features
+syn-918,2026-01-29,email,smb,5,Invoicing lacks purchase order fields for admins
+syn-919,2025-11-30,intercom,consumer,5,We saw multiple outages this week in teh mobile app
+syn-920,2025-12-22,app_store,startup,1,App freezes when filtering by tags
+syn-921,2026-02-10,app_store,consumer,1,Funnel view would be helpful
+syn-922,2026-02-19,zendesk,smb,5,Login fails with a 500 error for our team
+syn-923,2025-10-08,survey,smb,2,the app crashes when i try to export with large datasets
+syn-924,2025-11-28,slack,startup,1,Mobile search doesn't work this week!!!
+syn-925,2026-01-05,app_store,enterprise,3,Fast setup and easy to use for admins
+syn-926,2026-01-18,intercom,mid-market,4,our team adopted this quickly
+syn-927,2025-12-24,slack,startup,2,We saw multiple outages this week in production
+syn-928,2025-12-01,zendesk,enterprise,3,I can't find the export button in production
+syn-929,2026-02-14,slack,enterprise,2,we couldn't reach anyone during outage
+syn-930,2025-10-24,intercom,smb,4,Two-factor auth looped me back to login for our team
+syn-931,2025-09-28,survey,startup,2,We  need  annual  discounts  during  onboarding!!!
+syn-932,2026-03-01,slack,mid-market,1,Permissions are too broad after migration
+syn-933,2025-10-06,slack,startup,4,Love the new dashboard for our team
+syn-934,2025-12-15,slack,smb,5,Service was down this morning when multiple users edit
+syn-935,2025-09-18,zendesk,mid-market,3,We need audit logs for compliance for new users
+syn-936,2026-01-05,intercom,mid-market,1,A  calendar  view  would  be  amazing  for  admins
+syn-937,2025-09-20,app_store,mid-market,5,collaboration  feels  clunky  for  admins
+syn-938,2026-01-07,slack,startup,3,Webhooks fail intermittently
+syn-939,2025-10-12,survey,enterprise,3,Collaboration feels clunky in production
+syn-940,2026-01-10,email,startup,3,the report screen is broken and won't load
+syn-941,2025-11-18,email,mid-market,3,Billing page is confusing during onboarding
+syn-942,2025-09-15,app_store,consumer,1,Version history is missing during onboarding
+syn-943,2025-09-19,zendesk,startup,2,The help center search doesn't work with large datasets
+syn-944,2026-03-03,zendesk,smb,5,We  need  data  residency  options  this  week
+syn-945,2025-12-14,app_store,consumer,5,it is confusing to invite new teammates for our team
+syn-946,2026-03-05,survey,smb,2,Mobile app keeps logging me out
+syn-947,2025-11-22,slack,smb,5,Data loss after migration on the enterprise plan
+syn-948,2025-12-27,email,startup,5,Offline mode would be helpful
+syn-949,2025-11-05,slack,smb,4,Salesforce sync is incomplete!!!
+syn-950,2026-02-19,zendesk,consumer,3,collaboration feels clunky during onboarding
+syn-951,2025-12-03,zendesk,startup,1,Fast  setup  and  easy  to  use  this  week
+syn-952,2026-02-17,app_store,consumer,4,Need templates for common workflows for our team
+syn-953,2025-11-01,zendesk,consumer,4,Retention view is missing on Safari
+syn-954,2026-03-12,survey,consumer,2,iOS app crashes on launch
+syn-955,2026-03-07,email,startup,4,The onboarding is not clear after migration
+syn-956,2025-10-08,slack,startup,5,Search takes forever to return results for admins
+syn-957,2025-11-12,survey,smb,3,I don't understand the difference between views for our team
+syn-958,2025-11-25,zendesk,enterprise,3,the empty state doesn't explain what to do in the mobile app
+syn-959,2025-11-20,intercom,smb,2,We need recurring tasks for our team!!!
+syn-960,2025-09-14,email,startup,5,Can't bulk archive projects this week
+syn-961,2026-02-06,app_store,smb,4,A calendar view would be amazing
+syn-962,2025-09-26,email,smb,2,Need custom fields for projects for admins
+syn-963,2026-02-01,zendesk,enterprise,1,Trends  chart  is  confusing
+syn-964,2026-01-28,slack,startup,4,Data refresh is too infrequent since the last update
+syn-965,2026-03-06,zendesk,smb,1,Please add dark mode
+syn-966,2025-12-30,zendesk,mid-market,2,Can't bulk archive projects on Chrome
+syn-967,2026-02-06,intercom,smb,4,We need better onboarding help
+syn-968,2026-01-19,email,startup,5,We want role-based permissions on Safari
+syn-969,2025-12-07,intercom,consumer,1,version history is missing!!!
+syn-970,2025-12-29,app_store,startup,3,Mobile  search  doesn't  work  on  the  enterprise  plan!!!
+syn-971,2025-12-01,email,enterprise,5,A calendar view would be amazing
+syn-972,2026-01-21,app_store,enterprise,2,the empty state doesn't explain what to do
+syn-973,2025-10-20,email,enterprise,3,Please  add  a  lower-tier  plan
+syn-974,2026-03-03,intercom,enterprise,4,Please support multi-currency billing after migration
+syn-975,2026-02-27,intercom,mid-market,5,Our  team  adopted  this  quickly  for  admins
+syn-976,2025-11-23,slack,startup,5,Status page didn't show the outage!!!
+syn-977,2026-02-27,zendesk,mid-market,1,Mobile app keeps logging me out after migration
+syn-978,2026-03-10,slack,mid-market,1,Login fails with a 500 error with large datasets
+syn-979,2025-12-29,zendesk,consumer,4,Please add dark mode this week
+syn-980,2026-01-16,survey,smb,3,Duplicate records are created on import
+syn-981,2025-11-28,slack,consumer,4,permissions are too broad in the mobile app
+syn-982,2026-02-10,app_store,mid-market,1,Considering canceling because it's unreliable this week
+syn-983,2026-01-01,email,startup,3,Our  team  adopted  this  quickly  with  large  datasets!!!
+syn-984,2026-01-15,zendesk,startup,2,Please add dark mode after migration!!!
+syn-985,2025-12-17,app_store,consumer,2,We need better onboarding help in the mobile app
+syn-986,2026-02-27,intercom,consumer,4,PDF export produces a blank file
+syn-987,2025-11-14,slack,mid-market,2,We need data residency options after migration
+syn-988,2025-12-17,email,startup,1,Notifications stop working after the latest update!!!
+syn-989,2025-10-19,slack,smb,3,Looking at alternatives because of performance in the mobile app
+syn-990,2026-01-17,survey,enterprise,5,CSV import mapping keeps resetting for admins
+syn-991,2026-01-02,app_store,startup,2,Add SSO support for Okta
+syn-992,2025-09-19,email,startup,5,our  team  adopted  this  quickly  when  multiple  users  edit!!!
+syn-993,2025-12-13,email,enterprise,5,reports are missing key metrics since the last update
+syn-994,2025-12-08,slack,startup,1,This tool saves us hours every week for new users
+syn-995,2025-12-08,survey,smb,5,Docs are missing key steps in production
+syn-996,2025-12-23,email,consumer,5,the report screen is broken and won't load in the mobile app
+syn-997,2026-02-22,zendesk,consumer,5,We  need  approval  workflows  after  migration
+syn-998,2025-10-30,email,startup,3,we need better onboarding help
+syn-999,2025-12-11,zendesk,startup,3,We might churn if this isn't fixed soon
+syn-1000,2025-09-27,survey,consumer,2,Too many clicks to create a report during onboarding
+syn-1001,2025-11-29,slack,consumer,2,Can't bulk archive projects when multiple users edit!!!
+syn-1002,2026-01-22,zendesk,startup,1,looking at alternatives because of performance on the enterprise plan
+syn-1003,2026-03-05,survey,enterprise,2,API docs are outdated with large datasets
+syn-1004,2025-10-22,zendesk,smb,1,A calendar view would be amazing for new users
+syn-1005,2025-12-13,survey,startup,4,Retention  view  is  missing
+syn-1006,2025-11-03,intercom,mid-market,1,Docs are missing key steps
+syn-1007,2026-02-17,zendesk,smb,4,Tasks are not assigned clearly
+syn-1008,2025-12-22,zendesk,mid-market,1,Reports are missing key metrics for new users
+syn-1009,2025-12-30,app_store,startup,4,We were charged twice this month after migration
+syn-1010,2026-02-05,intercom,mid-market,5,"Great product, support is fantastic in the mobile app"
+syn-1011,2026-03-07,app_store,mid-market,3,Need  a  Jira  integration  for  our  team
+syn-1012,2026-02-11,survey,startup,4,The help center search doesn't work when multiple users edit
+syn-1013,2026-02-21,slack,mid-market,1,considering canceling because it's unreliable
+syn-1014,2025-09-18,app_store,enterprise,4,Exported  data  doesn't  match  dashboard  in  the  mobile  app
+syn-1015,2025-10-04,intercom,mid-market,2,The UI feels cluttered when multiple users edit
+syn-1016,2025-11-06,app_store,mid-market,2,Rollback failed after update
+syn-1017,2026-01-19,slack,mid-market,1,add a public api for reporting!!!
+syn-1018,2026-01-26,app_store,mid-market,3,Docs are missing key steps
+syn-1019,2026-02-13,app_store,startup,4,Data  refresh  is  too  infrequent
+syn-1020,2025-12-02,slack,mid-market,4,Exported data doesn't match dashboard
+syn-1021,2026-02-26,email,smb,3,Tags disappear after save since the last update
+syn-1022,2026-01-16,app_store,enterprise,3,funnel view would be helpful for admins
+syn-1023,2025-10-08,app_store,mid-market,5,can't bulk archive projects this week
+syn-1024,2025-09-27,intercom,consumer,2,The app crashes when I try to export
+syn-1025,2026-01-31,app_store,smb,4,Need better notifications for edits this week
+syn-1026,2025-11-09,intercom,mid-market,3,Invoicing lacks purchase order fields
+syn-1027,2025-12-07,slack,startup,2,We need audit logs for compliance with large datasets!!!
+syn-1028,2025-10-26,email,mid-market,1,Considering  canceling  because  it's  unreliable  for  new  users
+syn-1029,2025-12-26,app_store,startup,2,We saw multiple outages this week
+syn-1030,2025-11-29,email,smb,4,Navigation is inconsistent between pages
+syn-1031,2026-02-14,survey,mid-market,5,We need data residency options during onboarding
+syn-1032,2026-02-05,slack,enterprise,1,the save button doesn't do anything
+syn-1033,2025-11-12,email,consumer,2,slack integration stopped posting
+syn-1034,2025-10-11,survey,enterprise,3,the mobile app feels sluggish in the mobile app
+syn-1035,2025-10-22,slack,enterprise,1,Hard to understand overage fees in production
+syn-1036,2026-03-04,survey,startup,2,Support response was slow with large datasets
+syn-1037,2025-12-28,slack,smb,5,Timezone handling is inconsistent
+syn-1038,2025-10-07,slack,smb,5,Trends chart is confusing
+syn-1039,2025-10-30,slack,startup,1,If the outage happens again we will leave in production
+syn-1040,2025-10-27,survey,smb,1,Funnel view would be helpful for admins
+syn-1041,2025-12-31,survey,consumer,3,file upload stalls at 90% this week
+syn-1042,2025-10-13,zendesk,enterprise,2,Need better notifications for edits
+syn-1043,2026-01-02,slack,consumer,4,We might churn if this isn't fixed soon on the enterprise plan
+syn-1044,2026-01-30,survey,enterprise,3,We need annual discounts since the last update!!!
+syn-1045,2026-02-11,zendesk,consumer,4,Please add dark mode with large datasets
+syn-1046,2025-10-10,zendesk,mid-market,3,Rollback  failed  after  update  for  admins
+syn-1047,2025-09-28,app_store,mid-market,1,push notifications arrive hours late for admins
+syn-1048,2026-01-24,survey,smb,2,Too many notification emails on Chrome
+syn-1049,2025-11-05,intercom,consumer,3,Login fails with a 500 error for new users
+syn-1050,2026-02-27,email,enterprise,4,Bulk actions time out
+syn-1051,2026-03-06,email,mid-market,2,Can't  bulk  archive  projects  on  Safari
+syn-1052,2025-10-25,app_store,mid-market,5,mobile  app  keeps  logging  me  out  when  multiple  users  edit
+syn-1053,2025-10-14,slack,smb,5,PDF export produces a blank file
+syn-1054,2026-01-04,intercom,mid-market,4,The save button doesn't do anything on Chrome!!!
+syn-1055,2026-03-13,app_store,smb,5,Bulk actions time out
+syn-1056,2026-02-18,zendesk,enterprise,2,Comments  need  @mentions  after  migration!!!
+syn-1057,2026-02-21,slack,mid-market,3,Trends chart is confusing
+syn-1058,2026-01-15,zendesk,smb,2,we need annual discounts during onboarding
+syn-1059,2025-09-30,email,startup,2,Zapier triggers are delayed for admins
+syn-1060,2025-09-20,app_store,mid-market,3,File upload stalls at 90% for new users
+syn-1061,2025-09-26,slack,mid-market,4,considering canceling because it's unreliable since the last update
+syn-1062,2026-02-15,slack,smb,1,Push notifications arrive hours late in production
+syn-1063,2025-11-14,email,mid-market,1,Salesforce sync is incomplete in production!!!
+syn-1064,2025-12-08,email,smb,4,Need templates for common workflows after migration
+syn-1065,2026-01-04,email,startup,5,Sync is unreliable across devices since the last update
+syn-1066,2025-10-19,zendesk,mid-market,3,The report screen is broken and won't load in the mobile app
+syn-1067,2026-02-04,zendesk,mid-market,3,Search  takes  forever  to  return  results  with  large  datasets
+syn-1068,2025-12-08,intercom,startup,2,We need audit logs for compliance when multiple users edit!!!
+syn-1069,2025-11-15,slack,mid-market,1,Comments need @mentions on Chrome
+syn-1070,2025-11-25,email,startup,5,We saw multiple outages this week this week
+syn-1071,2026-01-12,app_store,smb,3,We want role-based permissions on Safari!!!
+syn-1072,2026-01-18,app_store,startup,1,data sync failed and now it's stuck during onboarding
+syn-1073,2026-03-05,app_store,startup,2,Funnel view would be helpful
+syn-1074,2026-02-16,slack,startup,1,salesforce sync is incomplete
+syn-1075,2025-12-01,survey,enterprise,3,We need a HubSpot integration for new users
+syn-1076,2025-10-28,app_store,enterprise,2,Docs are missing key steps
+syn-1077,2025-10-13,app_store,mid-market,5,we need better onboarding help!!!
+syn-1078,2025-12-09,app_store,startup,3,can't bulk archive projects in the mobile app
+syn-1079,2026-03-04,email,enterprise,3,We need audit logs for compliance this week
+syn-1080,2025-10-02,survey,startup,3,charts take too long to render!!!
+syn-1081,2025-10-30,email,startup,1,Collaboration feels clunky
+syn-1082,2025-11-02,slack,enterprise,3,We want role-based permissions this week
+syn-1083,2025-11-23,intercom,mid-market,5,SOC2 report is required this week
+syn-1084,2025-10-18,survey,mid-market,4,Looking  at  alternatives  because  of  performance
+syn-1085,2025-11-29,zendesk,enterprise,4,We might churn if this isn't fixed soon on Chrome
+syn-1086,2025-12-20,zendesk,enterprise,5,android app is missing key features after migration
+syn-1087,2025-10-22,intercom,smb,3,We need data residency options
+syn-1088,2026-01-07,survey,enterprise,5,We need cohort analysis
+syn-1089,2025-11-14,intercom,mid-market,5,Need custom fields for projects in production
+syn-1090,2025-11-08,zendesk,startup,5,We need a HubSpot integration during onboarding!!!
+syn-1091,2025-10-18,app_store,mid-market,2,Push notifications arrive hours late!!!
+syn-1092,2025-10-03,intercom,smb,5,System feels unstable with large datasets
+syn-1093,2026-01-27,survey,smb,1,We saw multiple outages this week
+syn-1094,2025-11-26,survey,mid-market,1,Retention view is missing this week!!!
+syn-1095,2026-03-08,app_store,consumer,2,"Great product, support is fantastic!!!"
+syn-1096,2025-12-04,email,consumer,2,CSV import mapping keeps resetting!!!
+syn-1097,2026-02-08,app_store,enterprise,1,CSV import mapping keeps resetting when multiple users edit
+syn-1098,2025-11-05,slack,enterprise,5,Hard to understand overage fees on Chrome
+syn-1099,2025-09-20,slack,startup,5,retention view is missing
+syn-1100,2025-10-09,slack,consumer,1,Data refresh is too infrequent during onboarding
+syn-1101,2025-12-01,slack,consumer,4,Can't  bulk  archive  projects
+syn-1102,2026-01-29,app_store,startup,3,Support response was slow when multiple users edit
+syn-1103,2025-11-08,zendesk,smb,3,iOS  app  crashes  on  launch!!!
+syn-1104,2026-02-04,email,smb,1,SOC2 report is required for admins
+syn-1105,2025-11-12,slack,startup,3,This tool saves us hours every week on Safari
+syn-1106,2026-01-18,email,smb,2,Offline mode would be helpful
+syn-1107,2026-01-29,app_store,mid-market,5,Notifications stop working after the latest update for new users
+syn-1108,2025-11-10,survey,enterprise,1,Trends chart is confusing when multiple users edit
+syn-1109,2025-10-01,intercom,consumer,2,Exported data doesn't match dashboard since teh last update
+syn-1110,2025-10-23,email,consumer,1,Please  add  a  lower-tier  plan!!!
+syn-1111,2026-01-10,zendesk,startup,2,The mobile app feels sluggish since the last update
+syn-1112,2026-02-08,email,smb,1,File upload stalls at 90% in the mobile app
+syn-1113,2025-12-22,slack,enterprise,2,Invoicing lacks purchase order fields with large datasets
+syn-1114,2025-11-23,intercom,startup,2,Duplicate  records  are  created  on  import  for  admins
+syn-1115,2025-11-02,app_store,smb,3,We need recurring tasks during onboarding
+syn-1116,2026-01-26,survey,enterprise,3,this tool saves us hours every week for new users
+syn-1117,2025-12-16,slack,consumer,2,data refresh is too infrequent on the enterprise plan
+syn-1118,2026-02-15,slack,smb,5,Billing page is confusing
+syn-1119,2026-02-01,app_store,consumer,4,We need annual discounts since the last update
+syn-1120,2025-12-18,slack,smb,3,Docs are missing key steps in the mobile app
+syn-1121,2025-11-29,app_store,mid-market,4,Automations  are  limited  during  onboarding!!!
+syn-1122,2026-03-07,app_store,startup,4,Considering canceling because it's unreliable
+syn-1123,2026-02-22,zendesk,mid-market,3,Trends chart is confusing since the last update
+syn-1124,2026-01-09,app_store,consumer,5,Tags disappear after save for our team
+syn-1125,2025-11-13,zendesk,enterprise,3,Service was down this morning on Chrome
+syn-1126,2025-12-20,email,consumer,3,We couldn't reach anyone during outage
+syn-1127,2026-01-18,zendesk,smb,4,We need audit logs for compliance with large datasets
+syn-1128,2026-03-08,zendesk,enterprise,4,The analytics view is excellent since the last update
+syn-1129,2025-12-08,intercom,consumer,4,the help center search doesn't work
+syn-1130,2026-02-24,slack,enterprise,5,Charts take too long to render
+syn-1131,2025-11-14,email,mid-market,1,Add  a  public  API  for  reporting
+syn-1132,2025-10-29,slack,startup,1,Docs are missing key steps on Safari!!!
+syn-1133,2026-01-06,zendesk,consumer,3,System feels unstable after migration!!!
+syn-1134,2026-02-02,zendesk,mid-market,2,Approval steps are too rigid
+syn-1135,2026-02-24,app_store,smb,2,Permissions are too broad for new users
+syn-1136,2026-03-07,zendesk,startup,1,Invoicing lacks purchase order fields during onboarding
+syn-1137,2026-01-22,zendesk,startup,5,service was down this morning on safari
+syn-1138,2026-01-19,intercom,startup,5,The onboarding is not clear
+syn-1139,2025-11-11,app_store,consumer,1,tasks are not assigned clearly
+syn-1140,2025-12-24,intercom,startup,3,we need recurring tasks with large datasets
+syn-1141,2025-09-29,app_store,enterprise,2,our team adopted this quickly on chrome
+syn-1142,2025-10-12,zendesk,smb,3,"Great  product,  support  is  fantastic  this  week!!!"
+syn-1143,2026-01-26,app_store,enterprise,2,We couldn't reach anyone during outage this week
+syn-1144,2026-03-07,app_store,enterprise,4,Two-factor auth looped me back to login during onboarding
+syn-1145,2026-02-16,intercom,smb,2,The page lags when I open large projects
+syn-1146,2025-11-21,zendesk,consumer,1,Please support multi-currency billing
+syn-1147,2025-11-07,slack,consumer,2,SOC2  report  is  required  in  the  mobile  app
+syn-1148,2025-11-30,app_store,consumer,1,ios  app  crashes  on  launch  with  large  datasets
+syn-1149,2025-10-31,email,consumer,3,"Great product, support is fantastic on Safari"
+syn-1150,2026-01-22,zendesk,enterprise,2,Android app is missing key features on Chrome
+syn-1151,2025-10-17,survey,startup,2,Loading the timeline takes more than 30 seconds in production
+syn-1152,2026-01-25,app_store,smb,4,Need templates for common workflows for admins
+syn-1153,2025-09-30,intercom,consumer,2,we need recurring tasks
+syn-1154,2025-12-15,app_store,startup,4,Too many clicks to create a report!!!
+syn-1155,2026-01-16,intercom,mid-market,3,Add a public API for reporting when multiple users edit
+syn-1156,2025-10-29,zendesk,smb,2,Mobile search doesn't work
+syn-1157,2025-10-26,email,startup,2,I can't find the export button
+syn-1158,2025-11-12,survey,smb,2,Considering canceling because it's unreliable
+syn-1159,2026-02-24,intercom,startup,2,We need audit logs for compliance on Safari
+syn-1160,2026-02-01,slack,startup,4,Push notifications arrive hours late
+syn-1161,2025-10-15,slack,mid-market,2,Invoicing lacks purchase order fields!!!
+syn-1162,2026-02-15,slack,consumer,4,approval steps are too rigid!!!
+syn-1163,2025-12-16,app_store,enterprise,4,Our team adopted this quickly when multiple users edit
+syn-1164,2025-11-09,app_store,mid-market,5,Considering canceling because it's unreliable
+syn-1165,2025-09-24,survey,startup,4,The onboarding is not clear
+syn-1166,2025-11-03,app_store,startup,3,Search takes forever to return results
+syn-1167,2025-09-24,app_store,enterprise,4,Comments need @mentions on Safari
+syn-1168,2026-02-16,email,enterprise,1,System feels unstable on Chrome
+syn-1169,2025-12-15,slack,startup,4,This tool saves us hours every week on Safari
+syn-1170,2025-10-19,zendesk,enterprise,3,Latency  spikes  during  peak  hours
+syn-1171,2025-09-20,app_store,smb,2,Navigation is inconsistent between pages
+syn-1172,2026-01-31,zendesk,consumer,5,If the outage happens again we will leave
+syn-1173,2025-12-13,email,consumer,2,Need  weekly  email  reports  in  production
+syn-1174,2025-12-06,zendesk,smb,4,Retention view is missing on Safari
+syn-1175,2026-02-13,zendesk,consumer,3,Version history is missing
+syn-1176,2025-09-25,survey,smb,2,we need data residency options during onboarding!!!
+syn-1177,2025-12-28,email,consumer,1,Trends chart is confusing this week!!!
+syn-1178,2026-01-15,slack,mid-market,2,Exported  data  doesn't  match  dashboard  for  our  team
+syn-1179,2025-10-08,survey,startup,4,The  analytics  view  is  excellent!!!
+syn-1180,2026-01-06,slack,smb,3,We were charged twice this month for new users
+syn-1181,2025-09-15,zendesk,consumer,5,Docs are missing key steps since the last update
+syn-1182,2025-10-10,zendesk,smb,5,Mobile app keeps logging me out
+syn-1183,2026-01-29,intercom,consumer,4,The analytics view is excellent when multiple users edit
+syn-1184,2026-03-06,slack,consumer,4,App freezes when filtering by tags on Safari!!!
+syn-1185,2025-12-19,zendesk,consumer,5,We couldn't reach anyone during outage
+syn-1186,2026-02-28,slack,smb,5,We couldn't reach anyone during outage
+syn-1187,2025-10-11,zendesk,mid-market,1,The onboarding is not clear
+syn-1188,2025-11-29,survey,startup,2,Duplicate records are created on import on the enterprise plan
+syn-1189,2025-12-01,zendesk,mid-market,3,Exported data doesn't match dashboard in production
+syn-1190,2026-02-26,slack,smb,1,We want role-based permissions on the enterprise plan!!!
+syn-1191,2025-10-19,email,smb,1,Need  a  Jira  integration!!!
+syn-1192,2025-09-20,zendesk,consumer,3,Slack  integration  stopped  posting
+syn-1193,2026-03-06,email,enterprise,5,csv import mapping keeps resetting
+syn-1194,2026-01-23,email,mid-market,5,Navigation  is  inconsistent  between  pages
+syn-1195,2025-10-23,intercom,smb,2,Funnel view would be helpful
+syn-1196,2025-11-11,slack,consumer,1,we  need  approval  workflows  when  multiple  users  edit
+syn-1197,2025-09-30,zendesk,smb,3,We want role-based permissions
+syn-1198,2025-11-08,intercom,startup,1,Push notifications arrive hours late
+syn-1199,2025-09-16,intercom,consumer,1,Trends chart is confusing during onboarding
+syn-1200,2026-03-01,email,enterprise,1,Billing page is confusing after migration
+syn-1201,2025-12-09,slack,enterprise,2,SOC2 report is required for new users
+syn-1202,2026-01-20,email,consumer,1,the empty state doesn't explain what to do
+syn-1203,2025-12-19,zendesk,startup,2,Latency spikes during peak hours on Safari!!!
+syn-1204,2025-09-20,email,smb,2,Too many notification emails this week
+syn-1205,2025-11-09,app_store,consumer,1,If the outage happens again we will leave
+syn-1206,2026-02-12,zendesk,startup,1,Service was down this morning
+syn-1207,2025-10-27,app_store,smb,5,Webhook retries are not documented on Safari
+syn-1208,2025-11-06,zendesk,mid-market,5,Considering  canceling  because  it's  unreliable
+syn-1209,2026-02-24,zendesk,startup,5,The mobile app feels sluggish on the enterprise plan
+syn-1210,2026-01-24,zendesk,smb,1,Collaboration feels clunky
+syn-1211,2025-12-03,survey,mid-market,3,The report screen is broken and won't load in the mobile app
+syn-1212,2026-01-10,email,consumer,3,can you add slack notifications since the last update
+syn-1213,2026-01-29,slack,smb,3,Webhooks fail intermittently in production
+syn-1214,2025-12-04,email,enterprise,2,the  page  lags  when  i  open  large  projects!!!
+syn-1215,2025-12-31,slack,consumer,4,File upload stalls at 90% for our team
+syn-1216,2026-02-02,survey,consumer,3,Approval steps are too rigid
+syn-1217,2026-03-08,survey,smb,2,"Great product, support is fantastic on Safari"
+syn-1218,2026-01-19,survey,startup,4,the mobile app feels sluggish for new users
+syn-1219,2025-10-29,zendesk,mid-market,2,Can't bulk archive projects during onboarding
+syn-1220,2025-11-29,app_store,smb,2,Invoicing lacks purchase order fields
+syn-1221,2025-10-05,survey,enterprise,2,We saw multiple outages this week for new users
+syn-1222,2026-03-07,slack,mid-market,4,Please add a lower-tier plan this week
+syn-1223,2026-01-22,zendesk,startup,3,Zapier triggers are delayed
+syn-1224,2025-10-04,intercom,enterprise,1,Approval steps are too rigid
+syn-1225,2025-12-12,zendesk,mid-market,2,please add dark mode when multiple users edit
+syn-1226,2025-12-29,app_store,enterprise,5,We need audit logs for compliance in production
+syn-1227,2025-11-13,slack,smb,2,Webhooks fail intermittently on the enterprise plan
+syn-1228,2026-01-29,intercom,consumer,3,I can't find teh export button!!!
+syn-1229,2025-12-17,intercom,smb,1,Need templates for common workflows for admins
+syn-1230,2025-09-23,zendesk,smb,3,webhooks fail intermittently
+syn-1231,2026-01-29,app_store,smb,2,We want role-based permissions!!!
+syn-1232,2025-12-25,app_store,startup,4,we paused renewal due to missing features
+syn-1233,2025-10-05,intercom,consumer,1,Reports  are  missing  key  metrics  with  large  datasets
+syn-1234,2025-12-18,app_store,consumer,4,SOC2 report is required for admins!!!
+syn-1235,2025-11-18,slack,enterprise,3,Docs are missing key steps in production
+syn-1236,2026-02-02,email,mid-market,1,it is confusing to invite new teammates!!!
+syn-1237,2025-10-15,slack,startup,3,Please  add  dark  mode
+syn-1238,2025-11-23,slack,mid-market,2,The  onboarding  is  not  clear  this  week
+syn-1239,2025-10-10,slack,mid-market,4,Search takes forever to return results on Chrome
+syn-1240,2026-01-05,zendesk,consumer,5,we need data residency options
+syn-1241,2025-12-02,slack,consumer,3,Billing page is confusing
+syn-1242,2026-03-12,slack,smb,3,We need better onboarding help
+syn-1243,2026-02-21,slack,startup,1,API docs are outdated for admins
+syn-1244,2025-12-22,survey,smb,4,We want role-based permissions in production
+syn-1245,2026-03-03,slack,smb,4,Collaboration feels clunky for admins
+syn-1246,2025-11-18,zendesk,mid-market,4,Can't bulk archive projects with large datasets
+syn-1247,2025-12-10,intercom,startup,2,Support response was slow
+syn-1248,2026-01-22,intercom,startup,4,Mobile search doesn't work!!!
+syn-1249,2025-11-06,survey,startup,2,Zapier triggers are delayed
+syn-1250,2025-11-01,survey,mid-market,4,Duplicate records are created on import on the enterprise plan
+syn-1251,2025-10-08,intercom,consumer,2,Duplicate records are created on import
+syn-1252,2026-02-25,intercom,startup,3,Please add SSO enforcement
+syn-1253,2025-11-12,app_store,consumer,3,We couldn't reach anyone during outage in production
+syn-1254,2025-10-13,email,mid-market,2,Need weekly email reports this week
+syn-1255,2025-12-21,intercom,consumer,4,Tags disappear after save for our team
+syn-1256,2026-01-23,app_store,mid-market,3,need templates for common workflows
+syn-1257,2026-01-03,app_store,startup,3,The mobile app feels sluggish on Chrome
+syn-1258,2026-01-23,email,consumer,3,Invoicing lacks purchase order fields!!!
+syn-1259,2026-03-06,slack,startup,1,The analytics view is excellent when multiple users edit
+syn-1260,2025-11-20,app_store,enterprise,3,Collaboration feels clunky
+syn-1261,2026-02-10,intercom,smb,5,automations are limited after migration
+syn-1262,2025-12-02,zendesk,smb,5,Numbers don't match between pages when multiple users edit
+syn-1263,2026-02-08,survey,enterprise,1,bulk actions time out with large datasets
+syn-1264,2025-12-17,intercom,startup,3,iOS app crashes on launch this week
+syn-1265,2026-02-19,zendesk,startup,2,Need custom fields for projects for our team
+syn-1266,2026-01-15,survey,enterprise,1,navigation is inconsistent between pages for our team
+syn-1267,2025-10-02,slack,startup,1,"Great product, support is fantastic!!!"
+syn-1268,2026-01-19,zendesk,consumer,4,soc2 report is required on safari
+syn-1269,2026-01-18,zendesk,consumer,1,PDF export produces a blank file
+syn-1270,2026-01-22,app_store,smb,4,Please add SSO enforcement for new users
+syn-1271,2026-01-25,intercom,enterprise,4,Navigation is inconsistent between pages for admins
+syn-1272,2025-10-13,app_store,smb,4,Too many clicks to create a report after migration
+syn-1273,2026-01-26,app_store,mid-market,4,Loading the timeline takes more than 30 seconds when multiple users edit
+syn-1274,2025-12-30,slack,mid-market,1,Status page didn't show the outage during onboarding
+syn-1275,2025-12-26,survey,startup,5,It is confusing to invite new teammates
+syn-1276,2026-01-01,survey,enterprise,3,API docs are outdated since the last update
+syn-1277,2026-02-11,slack,enterprise,4,Search takes forever to return results in the mobile app
+syn-1278,2026-01-03,intercom,consumer,4,Need a Jira integration on Safari
+syn-1279,2025-11-28,zendesk,enterprise,5,A calendar view would be amazing during onboarding!!!
+syn-1280,2026-01-04,intercom,smb,2,Search takes forever to return results
+syn-1281,2025-10-21,slack,startup,2,Our team adopted this quickly for our team!!!
+syn-1282,2025-12-08,slack,consumer,5,Bulk actions time out after migration
+syn-1283,2025-12-15,app_store,mid-market,4,Android app is missing key features
+syn-1284,2025-11-14,survey,consumer,2,Docs are missing key steps
+syn-1285,2026-02-01,email,mid-market,2,App freezes when filtering by tags when multiple users edit!!!
+syn-1286,2025-10-17,intercom,smb,5,Service was down this morning
+syn-1287,2025-12-08,email,startup,5,Slack integration stopped posting
+syn-1288,2025-11-17,zendesk,mid-market,1,we saw multiple outages this week on safari
+syn-1289,2026-01-19,email,enterprise,2,The empty state doesn't explain what to do on the enterprise plan
+syn-1290,2025-11-18,intercom,startup,3,The  app  crashes  when  I  try  to  export  on  the  enterprise  plan
+syn-1291,2025-10-14,survey,consumer,5,Service was down this morning
+syn-1292,2025-12-05,email,enterprise,4,The mobile app feels sluggish
+syn-1293,2026-01-08,email,enterprise,1,Tasks  are  not  assigned  clearly  for  our  team
+syn-1294,2025-10-10,survey,enterprise,3,Our team adopted this quickly!!!
+syn-1295,2026-02-09,email,enterprise,5,We  need  data  residency  options
+syn-1296,2026-03-01,app_store,consumer,1,We need recurring tasks for admins
+syn-1297,2026-02-13,slack,mid-market,1,Timezone handling is inconsistent
+syn-1298,2025-12-07,intercom,smb,2,Hard to understand overage fees for our team
+syn-1299,2026-02-12,intercom,mid-market,2,This tool saves us hours every week
+syn-1300,2025-11-23,intercom,consumer,3,Offline mode would be helpful!!!
+syn-1301,2025-09-24,app_store,startup,4,i  don't  understand  the  difference  between  views  in  the  mobile  app
+syn-1302,2025-12-08,email,smb,4,"Great product, support is fantastic this week"
+syn-1303,2025-09-15,survey,enterprise,3,a calendar view would be amazing on the enterprise plan
+syn-1304,2026-02-06,app_store,mid-market,4,charts take too long to render
+syn-1305,2025-10-04,email,enterprise,2,Invoicing lacks purchase order fields
+syn-1306,2025-10-04,app_store,mid-market,3,Mobile search doesn't work with large datasets
+syn-1307,2025-12-08,survey,startup,5,support response was slow
+syn-1308,2025-10-02,zendesk,mid-market,5,Our team adopted this quickly
+syn-1309,2026-02-04,slack,enterprise,3,soc2  report  is  required!!!
+syn-1310,2025-12-20,app_store,startup,5,If the outage happens again we will leave on Chrome
+syn-1311,2025-10-11,slack,consumer,2,Data refresh is too infrequent
+syn-1312,2025-10-03,app_store,smb,3,Numbers  don't  match  between  pages  for  admins
+syn-1313,2026-01-23,app_store,consumer,4,This tool saves us hours every week
+syn-1314,2025-09-18,app_store,mid-market,3,Looking at alternatives because of performance on Chrome
+syn-1315,2025-10-01,zendesk,mid-market,5,Exported data doesn't match dashboard
+syn-1316,2025-10-19,survey,consumer,3,Exported data doesn't match dashboard
+syn-1317,2026-03-13,intercom,mid-market,3,Android app is missing key features
+syn-1318,2026-01-04,intercom,startup,4,Data refresh is too infrequent
+syn-1319,2026-03-03,intercom,smb,1,The empty state doesn't explain what to do in production!!!
+syn-1320,2025-10-19,intercom,enterprise,1,We might churn if this isn't fixed soon
+syn-1321,2026-01-04,email,smb,2,Trends chart is confusing
+syn-1322,2025-10-26,email,enterprise,2,Mobile app keeps logging me out in production
+syn-1323,2026-01-30,zendesk,mid-market,3,Add SSO support for Okta
+syn-1324,2026-01-13,intercom,enterprise,4,It is confusing to invite new teammates in the mobile app
+syn-1325,2026-01-20,slack,startup,4,can't bulk archive projects during onboarding
+syn-1326,2025-09-14,intercom,consumer,4,We need cohort analysis for new users
+syn-1327,2025-12-06,email,startup,1,Salesforce sync is incomplete in production
+syn-1328,2025-12-06,intercom,startup,4,Our team adopted this quickly
+syn-1329,2026-02-01,zendesk,mid-market,5,Can't bulk archive projects in the mobile app
+syn-1330,2026-02-18,email,consumer,1,pricing feels too expensive
+syn-1331,2026-01-25,zendesk,startup,3,Considering canceling because it's unreliable in the mobile app
+syn-1332,2026-01-27,app_store,consumer,4,Webhook retries are not documented when multiple users edit
+syn-1333,2026-01-04,zendesk,consumer,1,we couldn't reach anyone during outage with large datasets
+syn-1334,2026-03-11,app_store,mid-market,3,Need templates for common workflows
+syn-1335,2026-01-11,email,smb,5,Comments disappear after refresh for our team
+syn-1336,2026-03-03,intercom,startup,2,If the outage happens again we will leave this week
+syn-1337,2025-10-30,survey,consumer,3,Notifications stop working after the latest update with large datasets
+syn-1338,2025-12-09,app_store,enterprise,5,rollback  failed  after  update  during  onboarding!!!
+syn-1339,2025-10-01,zendesk,startup,5,the help center search doesn't work in production
+syn-1340,2026-01-08,survey,startup,4,Offline mode would be helpful!!!
+syn-1341,2025-10-01,intercom,smb,3,automations are limited
+syn-1342,2025-11-02,email,startup,1,app freezes when filtering by tags during onboarding
+syn-1343,2025-10-21,app_store,enterprise,1,duplicate records are created on import since the last update
+syn-1344,2025-12-09,intercom,consumer,5,Please add a lower-tier plan during onboarding
+syn-1345,2025-10-20,email,enterprise,2,The empty state doesn't explain what to do
+syn-1346,2026-01-22,intercom,consumer,4,Sync is unreliable across devices
+syn-1347,2025-11-27,zendesk,startup,5,If the outage happens again we will leave for our team
+syn-1348,2025-11-14,zendesk,startup,1,We  might  churn  if  this  isn't  fixed  soon  on  teh  enterprise  plan
+syn-1349,2026-01-06,email,consumer,5,Need custom fields for projects
+syn-1350,2025-09-20,app_store,consumer,2,Need weekly email reports
+syn-1351,2025-11-30,intercom,consumer,3,Love the new dashboard in the mobile app
+syn-1352,2025-11-15,zendesk,enterprise,5,Considering canceling because it's unreliable
+syn-1353,2025-11-10,slack,enterprise,3,collaboration feels clunky
+syn-1354,2025-12-25,zendesk,startup,4,Latency spikes during peak hours during onboarding
+syn-1355,2026-02-01,email,smb,5,System feels unstable during onboarding
+syn-1356,2025-09-16,slack,mid-market,1,Rollback failed after update on teh enterprise plan
+syn-1357,2025-09-15,app_store,consumer,1,Two-factor auth looped me back to login this week
+syn-1358,2025-10-07,intercom,mid-market,2,The page lags when I open large projects!!!
+syn-1359,2025-12-31,zendesk,enterprise,4,Rollback failed after update
+syn-1360,2026-03-05,survey,smb,2,We might churn if this isn't fixed soon!!!
+syn-1361,2026-01-12,app_store,smb,2,Data refresh is too infrequent for new users
+syn-1362,2025-11-19,zendesk,mid-market,1,the analytics view is excellent this week
+syn-1363,2025-09-30,slack,consumer,5,Please add SSO enforcement
+syn-1364,2026-03-01,intercom,smb,4,Permissions are too broad
+syn-1365,2025-11-25,slack,smb,5,CSV import mapping keeps resetting during onboarding
+syn-1366,2026-02-04,intercom,mid-market,2,Need a Jira integration
+syn-1367,2025-12-16,email,smb,3,Numbers don't match between pages
+syn-1368,2025-11-04,app_store,consumer,4,i keep getting an error on the settings page when multiple users edit
+syn-1369,2025-12-29,email,startup,1,We were charged twice this month!!!
+syn-1370,2025-11-15,email,consumer,2,Please add SSO enforcement after migration
+syn-1371,2025-09-23,email,smb,4,Retention view is missing for admins
+syn-1372,2026-03-01,intercom,smb,5,Considering  canceling  because  it's  unreliable  for  our  team
+syn-1373,2026-02-28,survey,consumer,2,Support response was slow on Safari
+syn-1374,2025-09-27,zendesk,enterprise,4,We need audit logs for compliance
+syn-1375,2026-01-06,zendesk,smb,3,we want role-based permissions!!!
+syn-1376,2025-12-24,email,consumer,1,we couldn't reach anyone during outage
+syn-1377,2026-01-03,zendesk,enterprise,4,A calendar view would be amazing!!!
+syn-1378,2026-01-01,intercom,smb,1,reports are missing key metrics when multiple users edit
+syn-1379,2026-02-19,intercom,mid-market,2,we need approval workflows since the last update
+syn-1380,2026-03-06,app_store,startup,4,Exported data doesn't match dashboard on Safari
+syn-1381,2025-10-14,slack,enterprise,2,The UI feels cluttered
+syn-1382,2025-11-18,zendesk,enterprise,5,Tags  disappear  after  save
+syn-1383,2025-12-23,survey,enterprise,2,Comments need @mentions
+syn-1384,2025-12-16,intercom,consumer,1,The UI feels cluttered on the enterprise plan
+syn-1385,2025-09-24,zendesk,smb,4,exported data doesn't match dashboard when multiple users edit!!!
+syn-1386,2025-12-27,survey,enterprise,1,Android app is missing key features during onboarding
+syn-1387,2025-12-11,intercom,enterprise,3,Please add SSO enforcement on the enterprise plan
+syn-1388,2025-12-24,email,consumer,1,we  need  cohort  analysis
+syn-1389,2025-11-26,intercom,smb,3,we need data residency options
+syn-1390,2026-02-14,app_store,mid-market,5,The page lags when I open large projects after migration!!!
+syn-1391,2026-03-09,survey,mid-market,2,Love the new dashboard this week
+syn-1392,2025-11-07,email,mid-market,1,Webhook retries are not documented during onboarding
+syn-1393,2025-10-13,survey,consumer,3,We couldn't reach anyone during outage
+syn-1394,2026-03-13,intercom,startup,5,We might churn if this isn't fixed soon
+syn-1395,2026-01-09,zendesk,enterprise,2,Charges don't match usage
+syn-1396,2025-10-17,intercom,mid-market,1,Our team adopted this quickly on the enterprise plan!!!
+syn-1397,2025-12-09,app_store,startup,4,The save button doesn't do anything since the last update!!!
+syn-1398,2025-09-24,slack,mid-market,4,If the outage happens again we will leave!!!
+syn-1399,2025-11-16,email,smb,2,Numbers don't match between pages in the mobile app
+syn-1400,2025-10-29,intercom,consumer,4,Support response was slow
+syn-1401,2025-12-04,app_store,mid-market,4,Version history is missing
+syn-1402,2025-10-23,email,mid-market,1,The analytics view is excellent
+syn-1403,2026-02-14,zendesk,smb,3,looking at alternatives because of performance on safari
+syn-1404,2025-10-04,survey,consumer,1,Our team adopted this quickly
+syn-1405,2026-01-25,intercom,smb,4,Mobile app keeps logging me out on Safari
+syn-1406,2026-02-17,survey,startup,5,Looking at alternatives because of performance on Chrome
+syn-1407,2026-01-14,survey,consumer,1,Invoicing lacks purchase order fields when multiple users edit
+syn-1408,2026-02-23,intercom,consumer,4,We need bulk editing for tasks this week
+syn-1409,2025-11-29,intercom,smb,5,iOS app crashes on launch!!!
+syn-1410,2025-10-03,zendesk,enterprise,4,Approval steps are too rigid since the last update!!!
+syn-1411,2026-01-17,survey,smb,1,We paused renewal due to missing features with large datasets!!!
+syn-1412,2025-11-18,email,mid-market,1,Add a public API for reporting after migration
+syn-1413,2026-01-19,zendesk,mid-market,3,it is confusing to invite new teammates
+syn-1414,2026-01-20,app_store,smb,4,we need recurring tasks!!!
+syn-1415,2025-09-19,survey,enterprise,1,Offline mode would be helpful this week!!!
+syn-1416,2025-10-22,slack,consumer,5,Slack integration stopped posting during onboarding
+syn-1417,2025-10-08,survey,smb,3,Funnel view would be helpful after migration
+syn-1418,2025-10-27,survey,enterprise,5,We paused renewal due to missing features on Safari
+syn-1419,2025-11-11,survey,consumer,2,I can't find the export button
+syn-1420,2025-10-25,intercom,mid-market,5,charts take too long to render since the last update
+syn-1421,2025-11-24,survey,mid-market,2,we want role-based permissions on the enterprise plan
+syn-1422,2025-10-25,intercom,smb,4,our team adopted this quickly
+syn-1423,2025-09-24,slack,enterprise,1,zapier  triggers  are  delayed!!!
+syn-1424,2026-02-16,survey,consumer,3,we want role-based permissions on safari
+syn-1425,2025-11-04,slack,smb,3,File upload stalls at 90% this week
+syn-1426,2026-02-03,zendesk,smb,5,We might churn if this isn't fixed soon when multiple users edit
+syn-1427,2025-09-25,app_store,mid-market,4,app  freezes  when  filtering  by  tags  for  our  team
+syn-1428,2026-02-10,zendesk,startup,2,tasks are not assigned clearly in production
+syn-1429,2025-10-17,survey,enterprise,5,We paused renewal due to missing features in production!!!
+syn-1430,2025-12-13,intercom,consumer,5,The mobile app feels sluggish since the last update
+syn-1431,2025-10-29,intercom,consumer,5,Webhooks fail intermittently in the mobile app
+syn-1432,2025-11-06,zendesk,consumer,2,Notifications stop working after the latest update
+syn-1433,2026-02-25,zendesk,startup,5,Status page didn't show the outage!!!
+syn-1434,2026-01-10,survey,mid-market,3,Permissions are too broad on Chrome
+syn-1435,2025-10-03,survey,mid-market,3,we couldn't reach anyone during outage with large datasets
+syn-1436,2025-10-25,slack,mid-market,3,Too many notification emails when multiple users edit
+syn-1437,2025-11-02,email,consumer,5,Pricing feels too expensive
+syn-1438,2026-01-02,app_store,mid-market,4,Login fails with a 500 error
+syn-1439,2026-01-17,zendesk,smb,2,App freezes when filtering by tags on Chrome
+syn-1440,2025-10-11,survey,consumer,4,We  paused  renewal  due  to  missing  features  on  Safari
+syn-1441,2026-02-07,survey,smb,2,The UI feels cluttered since the last update!!!
+syn-1442,2025-11-04,survey,smb,4,Latency spikes during peak hours
+syn-1443,2026-03-11,intercom,mid-market,2,The empty state doesn't explain what to do
+syn-1444,2026-03-10,zendesk,startup,3,the app crashes when i try to export in production!!!
+syn-1445,2026-03-13,email,mid-market,4,Data refresh is too infrequent in the mobile app
+syn-1446,2025-10-30,slack,consumer,3,Need better notifications for edits!!!
+syn-1447,2025-11-29,zendesk,mid-market,2,The UI feels cluttered since the last update
+syn-1448,2026-03-04,slack,smb,2,we need annual discounts for admins
+syn-1449,2025-12-02,survey,startup,1,Support response was slow
+syn-1450,2026-02-27,email,mid-market,3,The onboarding is not clear
+syn-1451,2026-01-18,intercom,mid-market,2,Data  loss  after  migration
+syn-1452,2025-10-04,survey,startup,5,Looking at alternatives because of performance when multiple users edit
+syn-1453,2025-12-26,email,enterprise,5,Mobile search doesn't work for new users
+syn-1454,2026-02-07,survey,enterprise,2,Approval steps are too rigid since the last update
+syn-1455,2025-10-09,intercom,consumer,3,Our team adopted this quickly on Safari
+syn-1456,2026-01-30,survey,consumer,5,Add SSO support for Okta this week
+syn-1457,2025-10-11,slack,startup,1,We need better onboarding help during onboarding
+syn-1458,2025-10-20,intercom,smb,1,Permissions are too broad in production
+syn-1459,2026-01-25,zendesk,smb,2,We need data residency options
+syn-1460,2025-12-02,slack,enterprise,4,The help center search doesn't work for our team
+syn-1461,2025-10-31,email,mid-market,3,Support response was slow
+syn-1462,2025-12-15,survey,enterprise,2,Tasks are not assigned clearly for new users
+syn-1463,2025-09-21,zendesk,startup,3,Docs are missing key steps with large datasets!!!
+syn-1464,2025-10-21,survey,startup,1,Add a public API for reporting during onboarding
+syn-1465,2026-01-23,app_store,startup,5,iOS app crashes on launch
+syn-1466,2026-03-06,zendesk,startup,2,iOS  app  crashes  on  launch  with  large  datasets
+syn-1467,2026-02-27,intercom,startup,5,The app crashes when I try to export
+syn-1468,2026-03-01,intercom,startup,5,Billing page is confusing since the last update
+syn-1469,2026-01-27,slack,consumer,2,File upload stalls at 90%
+syn-1470,2025-11-07,survey,startup,5,Can't  bulk  archive  projects
+syn-1471,2025-11-28,slack,mid-market,5,SOC2 report is required on Safari
+syn-1472,2026-03-01,zendesk,consumer,5,Android app is missing key features with large datasets
+syn-1473,2025-11-17,zendesk,enterprise,2,Add SSO support for Okta for new users
+syn-1474,2026-02-21,survey,enterprise,2,We need cohort analysis
+syn-1475,2025-09-23,app_store,mid-market,4,API docs are outdated this week
+syn-1476,2025-10-25,app_store,smb,3,Tags disappear after save in production
+syn-1477,2026-02-17,survey,smb,3,The page lags when I open large projects!!!
+syn-1478,2026-02-05,survey,startup,5,Loading the timeline takes more than 30 seconds on Chrome!!!
+syn-1479,2026-01-26,intercom,mid-market,3,Webhooks fail intermittently when multiple users edit
+syn-1480,2026-01-13,survey,mid-market,5,We couldn't reach anyone during outage in production
+syn-1481,2025-11-18,slack,enterprise,4,Love the new dashboard
+syn-1482,2025-11-06,zendesk,startup,5,The help center search doesn't work
+syn-1483,2026-01-15,slack,smb,3,Mobile app keeps logging me out for our team!!!
+syn-1484,2025-11-19,intercom,smb,4,api docs are outdated
+syn-1485,2025-10-19,survey,startup,5,Offline mode would be helpful on Chrome
+syn-1486,2025-10-25,intercom,mid-market,2,Charts take too long to render with large datasets
+syn-1487,2025-11-23,slack,consumer,3,App freezes when filtering by tags
+syn-1488,2025-09-29,intercom,smb,3,Permissions are too broad after migration
+syn-1489,2026-01-27,zendesk,consumer,4,Need  templates  for  common  workflows  with  large  datasets!!!
+syn-1490,2026-01-02,survey,enterprise,5,can't bulk archive projects for new users
+syn-1491,2025-11-22,email,startup,2,Need custom fields for projects for new users
+syn-1492,2025-09-20,email,enterprise,4,Android app is missing key features since the last update
+syn-1493,2025-12-04,survey,consumer,3,Slack integration stopped posting on Safari!!!
+syn-1494,2025-12-08,app_store,smb,2,Need templates for common workflows on Chrome
+syn-1495,2025-09-20,email,consumer,3,Data loss after migration since the last update
+syn-1496,2026-02-15,app_store,startup,2,Rollback failed after update
+syn-1497,2025-11-10,zendesk,smb,4,Considering canceling because it's unreliable
+syn-1498,2025-09-19,app_store,enterprise,2,Webhooks fail intermittently after migration
+syn-1499,2025-12-05,email,smb,1,The UI feels cluttered!!!
+syn-1500,2025-10-05,intercom,consumer,5,retention view is missing on chrome
+syn-1501,2025-12-18,email,mid-market,3,We need bulk editing for tasks
+syn-1502,2025-12-20,app_store,mid-market,1,Search takes forever to return results
+syn-1503,2026-01-12,survey,startup,3,We need annual discounts since the last update
+syn-1504,2026-02-14,app_store,enterprise,1,Dashboard is painfully slow
+syn-1505,2025-10-21,intercom,consumer,2,We need approval workflows after migration
+syn-1506,2025-12-01,zendesk,mid-market,3,Duplicate records are created on import this week
+syn-1507,2025-10-27,survey,smb,3,The help center search doesn't work in production
+syn-1508,2025-10-03,app_store,consumer,4,Webhooks fail intermittently in production
+syn-1509,2025-12-26,email,enterprise,1,Too many notification emails
+syn-1510,2026-01-14,email,mid-market,1,Docs are missing key steps when multiple users edit!!!
+syn-1511,2025-12-22,intercom,mid-market,1,"great product, support is fantastic"
+syn-1512,2026-02-16,app_store,smb,3,We need cohort analysis for new users
+syn-1513,2026-01-16,survey,startup,4,Data loss after migration on Safari
+syn-1514,2026-02-24,email,mid-market,2,SOC2 report is required for our team
+syn-1515,2025-10-05,intercom,enterprise,4,I can't find the export button on the enterprise plan
+syn-1516,2026-03-07,email,mid-market,4,I keep getting an error on the settings page during onboarding
+syn-1517,2025-11-15,app_store,smb,3,System feels unstable
+syn-1518,2025-11-03,slack,startup,4,If the outage happens again we will leave this week
+syn-1519,2025-11-13,zendesk,enterprise,4,Our team adopted this quickly for our team
+syn-1520,2026-03-06,app_store,mid-market,2,Invoicing lacks purchase order fields on Safari
+syn-1521,2026-02-16,slack,startup,3,Mobile search doesn't work
+syn-1522,2025-10-17,email,mid-market,3,Add SSO support for Okta for new users
+syn-1523,2026-01-31,survey,smb,2,Please add SSO enforcement for admins
+syn-1524,2026-02-12,zendesk,startup,5,Data sync failed and now it's stuck when multiple users edit
+syn-1525,2025-10-12,survey,consumer,4,We need recurring tasks this week
+syn-1526,2026-01-10,zendesk,mid-market,1,Too many clicks to create a report when multiple users edit
+syn-1527,2026-01-28,intercom,enterprise,3,I can't find the export button
+syn-1528,2025-11-21,app_store,mid-market,3,Tags disappear after save
+syn-1529,2026-03-03,zendesk,enterprise,3,We need approval workflows for new users!!!
+syn-1530,2026-02-13,survey,enterprise,3,Permissions are too broad
+syn-1531,2025-09-30,email,mid-market,5,slack integration stopped posting
+syn-1532,2025-10-08,zendesk,enterprise,5,Tasks are not assigned clearly in the mobile app
+syn-1533,2026-03-01,slack,mid-market,2,The help center search doesn't work on Chrome!!!
+syn-1534,2025-09-25,zendesk,enterprise,1,Too many clicks to create a report when multiple users edit
+syn-1535,2026-02-07,slack,smb,5,We  need  bulk  editing  for  tasks  during  onboarding!!!
+syn-1536,2025-12-06,app_store,mid-market,5,Approval steps are too rigid after migration
+syn-1537,2025-12-31,zendesk,enterprise,1,the report screen is broken and won't load on chrome
+syn-1538,2026-03-11,email,smb,2,we need audit logs for compliance
+syn-1539,2025-12-06,intercom,enterprise,2,Mobile search doesn't work this week
+syn-1540,2025-11-17,intercom,mid-market,3,We need approval workflows
+syn-1541,2026-02-08,zendesk,enterprise,3,We were charged twice this month
+syn-1542,2026-01-13,email,startup,3,A calendar view would be amazing for admins
+syn-1543,2025-10-13,intercom,startup,2,the page lags when i open large projects for our team
+syn-1544,2026-02-01,slack,enterprise,2,ios app crashes on launch
+syn-1545,2025-10-01,survey,smb,4,We need audit logs for compliance on the enterprise plan
+syn-1546,2026-01-28,zendesk,smb,4,We need data residency options for admins
+syn-1547,2026-02-11,email,enterprise,1,i can't find the export button
+syn-1548,2026-01-02,intercom,startup,2,Pricing feels too expensive
+syn-1549,2026-02-04,email,enterprise,1,We need better onboarding help for our team
+syn-1550,2026-01-14,app_store,enterprise,1,need  weekly  email  reports  on  teh  enterprise  plan
+syn-1551,2026-02-12,slack,mid-market,1,Please add SSO enforcement
+syn-1552,2025-11-24,email,smb,4,Data sync failed and now it's stuck in production
+syn-1553,2025-10-09,survey,mid-market,4,Login fails with a 500 error for our team
+syn-1554,2026-01-11,zendesk,startup,1,If  the  outage  happens  again  we  will  leave!!!
+syn-1555,2025-10-14,intercom,enterprise,1,Dashboard is painfully slow
+syn-1556,2026-01-05,email,mid-market,5,the mobile app feels sluggish on chrome
+syn-1557,2026-03-03,app_store,consumer,5,add sso support for okta in production
+syn-1558,2025-10-29,survey,mid-market,1,File upload stalls at 90% when multiple users edit
+syn-1559,2025-11-28,survey,enterprise,2,Hard to understand overage fees on Chrome
+syn-1560,2025-12-21,survey,mid-market,2,Hard to understand overage fees for our team
+syn-1561,2026-01-05,zendesk,startup,2,we need data residency options on the enterprise plan
+syn-1562,2025-11-28,intercom,mid-market,1,Login fails with a 500 error for new users
+syn-1563,2025-12-09,slack,consumer,5,Considering  canceling  because  it's  unreliable
+syn-1564,2025-10-04,email,smb,5,Approval steps are too rigid
+syn-1565,2026-02-11,survey,smb,5,I keep getting an error on the settings page
+syn-1566,2026-02-26,intercom,smb,5,Fast setup and easy to use
+syn-1567,2025-10-20,intercom,smb,5,Latency spikes during peak hours for admins
+syn-1568,2025-10-13,app_store,mid-market,5,Service was down this morning
+syn-1569,2025-11-11,slack,enterprise,3,We need better onboarding help
+syn-1570,2026-03-02,survey,consumer,2,File upload stalls at 90% on Safari
+syn-1571,2026-02-14,survey,consumer,4,CSV import mapping keeps resetting with large datasets
+syn-1572,2025-10-08,survey,startup,5,Zapier triggers are delayed
+syn-1573,2025-11-20,intercom,mid-market,5,Our team adopted this quickly after migration
+syn-1574,2025-11-29,app_store,consumer,5,Reports are missing key metrics this week
+syn-1575,2025-09-16,email,mid-market,5,Mobile app keeps logging me out after migration
+syn-1576,2025-10-10,email,enterprise,4,Latency spikes during peak hours in the mobile app
+syn-1577,2026-01-09,app_store,consumer,2,Data sync failed and now it's stuck
+syn-1578,2026-01-09,intercom,smb,3,we were charged twice this month since the last update
+syn-1579,2025-12-26,survey,mid-market,3,I don't understand the difference between views when multiple users edit
+syn-1580,2025-11-27,survey,enterprise,4,The onboarding is not clear on Chrome
+syn-1581,2026-03-03,email,consumer,1,Duplicate records are created on import
+syn-1582,2026-02-15,zendesk,smb,5,Data loss after migration!!!
+syn-1583,2026-01-09,slack,consumer,4,Salesforce sync is incomplete
+syn-1584,2025-12-16,email,smb,3,Automations  are  limited
+syn-1585,2025-11-11,app_store,mid-market,4,search takes forever to return results this week
+syn-1586,2025-10-22,survey,mid-market,4,App freezes when filtering by tags for admins
+syn-1587,2025-10-11,intercom,startup,4,Exported data doesn't match dashboard on Safari!!!
+syn-1588,2025-10-16,app_store,mid-market,1,the app crashes when i try to export on chrome
+syn-1589,2025-10-07,survey,startup,4,SOC2 report is required
+syn-1590,2025-11-25,app_store,startup,4,Support response was slow during onboarding!!!
+syn-1591,2026-01-16,zendesk,consumer,5,Trends chart is confusing
+syn-1592,2026-02-08,slack,mid-market,4,The save button doesn't do anything when multiple users edit
+syn-1593,2026-02-28,intercom,startup,2,Need weekly email reports on the enterprise plan
+syn-1594,2025-11-12,app_store,startup,2,API docs are outdated in the mobile app
+syn-1595,2025-11-05,app_store,consumer,5,Trends  chart  is  confusing  for  our  team
+syn-1596,2025-11-07,email,mid-market,2,Service was down this morning for new users
+syn-1597,2025-11-19,zendesk,startup,3,a calendar view would be amazing in production
+syn-1598,2025-11-11,app_store,mid-market,4,Salesforce sync is incomplete on Safari!!!
+syn-1599,2025-10-02,zendesk,smb,3,Tasks are not assigned clearly during onboarding
+syn-1600,2025-12-11,app_store,enterprise,1,Zapier triggers are delayed on Chrome
+syn-1601,2026-02-22,intercom,mid-market,2,Docs are missing key steps in production
+syn-1602,2025-11-08,slack,consumer,1,Offline mode would be helpful
+syn-1603,2025-09-21,slack,mid-market,4,Can't bulk archive projects
+syn-1604,2025-11-12,app_store,enterprise,5,Need  a  Jira  integration  when  multiple  users  edit
+syn-1605,2025-10-02,zendesk,enterprise,4,search takes forever to return results
+syn-1606,2026-01-14,app_store,enterprise,1,This tool saves us hours every week!!!
+syn-1607,2025-11-25,app_store,mid-market,3,The UI feels cluttered when multiple users edit
+syn-1608,2026-01-19,email,smb,1,Looking at alternatives because of performance
+syn-1609,2025-09-28,slack,smb,2,tags disappear after save
+syn-1610,2025-10-05,email,consumer,4,I can't find the export button for new users
+syn-1611,2025-11-11,intercom,smb,4,Offline mode would be helpful in the mobile app
+syn-1612,2025-12-06,slack,smb,2,Android app is missing key features for our team
+syn-1613,2026-01-12,zendesk,consumer,1,We might churn if this isn't fixed soon
+syn-1614,2025-10-19,zendesk,mid-market,5,Mobile app keeps logging me out
+syn-1615,2026-01-28,intercom,enterprise,1,file upload stalls at 90% since teh last update!!!
+syn-1616,2025-10-22,slack,startup,4,Data loss after migration on teh enterprise plan
+syn-1617,2026-01-12,email,smb,3,It is confusing to invite new teammates when multiple users edit
+syn-1618,2025-10-24,slack,mid-market,2,Our team adopted this quickly
+syn-1619,2026-03-09,survey,startup,2,we  need  cohort  analysis  after  migration
+syn-1620,2026-02-22,app_store,enterprise,1,PDF export produces a blank file
+syn-1621,2025-09-29,survey,smb,3,the  help  center  search  doesn't  work
+syn-1622,2025-11-19,email,smb,1,We  need  bulk  editing  for  tasks
+syn-1623,2025-10-07,intercom,smb,5,System  feels  unstable
+syn-1624,2025-10-05,survey,mid-market,4,We were charged twice this month since the last update!!!
+syn-1625,2025-11-13,email,startup,5,We need recurring tasks for new users
+syn-1626,2025-11-17,survey,enterprise,5,We  want  role-based  permissions  with  large  datasets
+syn-1627,2025-10-21,zendesk,startup,1,"Great product, support is fantastic on the enterprise plan"
+syn-1628,2026-02-23,survey,smb,3,We need audit logs for compliance for our team
+syn-1629,2025-12-05,email,mid-market,1,Reports are missing key metrics for admins!!!
+syn-1630,2025-10-13,survey,mid-market,4,The UI feels cluttered
+syn-1631,2026-01-05,slack,smb,3,We might churn if this isn't fixed soon after migration
+syn-1632,2025-12-22,survey,consumer,2,Mobile app keeps logging me out
+syn-1633,2026-03-01,intercom,startup,2,data sync failed and now it's stuck when multiple users edit
+syn-1634,2025-11-13,zendesk,consumer,2,funnel view would be helpful for our team
+syn-1635,2025-11-01,zendesk,mid-market,3,Need weekly email reports!!!
+syn-1636,2025-10-21,slack,enterprise,1,approval steps are too rigid during onboarding!!!
+syn-1637,2025-09-26,intercom,smb,2,The settings menu is hard to find
+syn-1638,2026-02-28,email,mid-market,2,Support response was slow
+syn-1639,2026-01-07,slack,enterprise,5,dashboard is painfully slow with large datasets
+syn-1640,2025-10-31,survey,startup,5,We need data residency options
+syn-1641,2026-02-19,email,consumer,2,We were charged twice this month after migration
+syn-1642,2026-02-23,intercom,smb,3,Timezone handling is inconsistent!!!
+syn-1643,2025-12-28,zendesk,smb,4,The  page  lags  when  I  open  large  projects  for  new  users
+syn-1644,2026-02-26,survey,smb,5,We paused renewal due to missing features
+syn-1645,2026-01-08,app_store,consumer,5,Support response was slow
+syn-1646,2025-10-03,app_store,startup,2,Charges don't match usage
+syn-1647,2025-11-19,email,smb,3,App freezes when filtering by tags for admins
+syn-1648,2025-12-18,app_store,enterprise,1,we  want  role-based  permissions
+syn-1649,2026-02-20,intercom,startup,5,Numbers  don't  match  between  pages
+syn-1650,2025-11-20,slack,startup,1,Service was down this morning!!!
+syn-1651,2026-01-04,slack,enterprise,2,Webhooks fail intermittently
+syn-1652,2026-02-26,intercom,mid-market,4,I keep getting an error on the settings page
+syn-1653,2025-09-27,slack,consumer,3,Search takes forever to return results in production
+syn-1654,2025-09-14,zendesk,mid-market,4,Need templates for common workflows for admins
+syn-1655,2026-02-25,intercom,enterprise,4,app freezes when filtering by tags
+syn-1656,2026-03-13,app_store,smb,2,We need data residency options in the mobile app!!!
+syn-1657,2025-12-27,slack,consumer,1,Loading  the  timeline  takes  more  than  30  seconds  for  new  users
+syn-1658,2026-01-10,app_store,consumer,3,Our team adopted this quickly after migration
+syn-1659,2025-09-30,intercom,startup,5,Mobile app keeps logging me out on the enterprise plan
+syn-1660,2026-01-11,survey,consumer,3,We need better onboarding help for new users
+syn-1661,2025-09-16,app_store,mid-market,1,Offline mode would be helpful
+syn-1662,2026-01-31,slack,smb,1,The  save  button  doesn't  do  anything  during  onboarding
+syn-1663,2025-11-16,email,smb,2,Need custom fields for projects during onboarding!!!
+syn-1664,2025-12-19,intercom,enterprise,1,The page lags when I open large projects
+syn-1665,2025-10-26,email,startup,5,File upload stalls at 90% during onboarding!!!
+syn-1666,2026-03-12,app_store,smb,4,We might churn if this isn't fixed soon on the enterprise plan
+syn-1667,2025-10-20,zendesk,enterprise,2,Retention view is missing
+syn-1668,2026-01-27,intercom,mid-market,4,Docs are missing key steps for our team
+syn-1669,2026-02-09,intercom,startup,1,Version history is missing on the enterprise plan
+syn-1670,2025-09-15,zendesk,enterprise,5,we want role-based permissions
+syn-1671,2025-09-19,app_store,consumer,1,API docs are outdated for new users
+syn-1672,2026-02-21,slack,consumer,3,Support response was slow
+syn-1673,2026-01-12,survey,consumer,5,Can't bulk archive projects on Safari
+syn-1674,2026-01-28,email,smb,3,Billing page is confusing during onboarding
+syn-1675,2026-03-13,intercom,mid-market,5,We need audit logs for compliance!!!
+syn-1676,2026-02-26,app_store,enterprise,3,charges don't match usage on chrome
+syn-1677,2026-02-13,intercom,startup,3,If the outage happens again we will leave
+syn-1678,2026-03-01,app_store,mid-market,2,pricing feels too expensive
+syn-1679,2026-01-10,app_store,mid-market,1,ios app crashes on launch
+syn-1680,2026-02-27,app_store,consumer,2,Mobile  search  doesn't  work  in  production
+syn-1681,2026-02-23,slack,enterprise,2,Can't bulk archive projects during onboarding!!!
+syn-1682,2025-10-09,intercom,mid-market,5,please support multi-currency billing
+syn-1683,2026-02-24,email,startup,4,Billing page is confusing
+syn-1684,2026-02-27,app_store,startup,5,Webhooks  fail  intermittently  with  large  datasets
+syn-1685,2025-09-15,survey,mid-market,1,Too many notification emails during onboarding
+syn-1686,2026-03-04,survey,startup,4,Sync is unreliable across devices in the mobile app
+syn-1687,2025-10-10,survey,mid-market,4,Charges don't match usage
+syn-1688,2026-02-04,app_store,mid-market,4,We  need  annual  discounts
+syn-1689,2025-11-02,email,enterprise,5,Offline mode would be helpful on Chrome
+syn-1690,2026-01-11,slack,smb,1,Tags disappear after save
+syn-1691,2025-12-31,survey,mid-market,3,sync is unreliable across devices for new users
+syn-1692,2025-09-18,zendesk,enterprise,1,App  freezes  when  filtering  by  tags  since  the  last  update
+syn-1693,2025-11-14,slack,startup,5,Too many notification emails!!!
+syn-1694,2025-10-02,app_store,mid-market,3,If the outage happens again we will leave for admins
+syn-1695,2025-11-05,survey,enterprise,4,The analytics view is excellent for admins
+syn-1696,2025-10-18,app_store,consumer,3,Charges don't match usage this week
+syn-1697,2025-12-02,app_store,startup,2,We want role-based permissions during onboarding
+syn-1698,2026-02-11,app_store,mid-market,4,Too many clicks to create a report when multiple users edit!!!
+syn-1699,2026-02-01,survey,enterprise,3,Navigation is inconsistent between pages on Chrome
+syn-1700,2025-09-20,intercom,enterprise,5,We need cohort analysis with large datasets
+syn-1701,2025-12-09,slack,consumer,4,the empty state doesn't explain what to do
+syn-1702,2026-01-27,survey,consumer,4,Add a public API for reporting this week
+syn-1703,2025-09-30,zendesk,enterprise,5,looking at alternatives because of performance
+syn-1704,2025-10-17,survey,startup,3,Docs are missing key steps
+syn-1705,2025-09-15,app_store,mid-market,4,we couldn't reach anyone during outage for our team
+syn-1706,2026-03-07,zendesk,startup,2,Please  add  dark  mode
+syn-1707,2025-10-10,app_store,mid-market,5,Mobile app keeps logging me out in production
+syn-1708,2026-03-05,zendesk,enterprise,2,too many clicks to create a report
+syn-1709,2026-01-25,email,startup,2,System feels unstable on Safari
+syn-1710,2026-01-18,zendesk,mid-market,2,We need approval workflows
+syn-1711,2025-10-10,email,mid-market,1,Offline mode would be helpful
+syn-1712,2025-12-13,zendesk,mid-market,2,Please add SSO enforcement
+syn-1713,2025-11-16,intercom,consumer,2,the  help  center  search  doesn't  work  in  production
+syn-1714,2026-03-04,intercom,enterprise,4,System feels unstable on the enterprise plan
+syn-1715,2025-10-22,slack,consumer,2,I can't find the export button in production
+syn-1716,2026-01-06,survey,startup,2,Need custom fields for projects
+syn-1717,2026-02-02,zendesk,mid-market,5,Funnel view would be helpful
+syn-1718,2025-10-20,zendesk,mid-market,2,I keep getting an error on the settings page
+syn-1719,2025-09-27,intercom,startup,2,Collaboration feels clunky this week
+syn-1720,2026-02-15,zendesk,enterprise,4,Timezone handling is inconsistent on Chrome
+syn-1721,2026-03-10,slack,enterprise,2,Exported data doesn't match dashboard
+syn-1722,2025-11-12,slack,smb,4,We saw multiple outages this week for our team
+syn-1723,2026-01-28,slack,enterprise,3,We want role-based permissions!!!
+syn-1724,2025-12-19,survey,smb,1,Please support multi-currency billing!!!
+syn-1725,2026-02-26,survey,enterprise,2,Please support multi-currency billing since the last update
+syn-1726,2026-02-07,slack,enterprise,2,Notifications stop working after the latest update this week!!!
+syn-1727,2025-11-30,survey,consumer,5,We need audit logs for compliance
+syn-1728,2026-01-13,intercom,consumer,2,Can't bulk archive projects for new users!!!
+syn-1729,2025-10-29,email,consumer,4,Push notifications arrive hours late!!!
+syn-1730,2025-09-16,slack,smb,2,Docs are missing key steps on Chrome
+syn-1731,2025-10-16,slack,smb,2,the onboarding is not clear
+syn-1732,2025-12-07,app_store,smb,5,love teh new dashboard this week
+syn-1733,2025-12-24,email,startup,4,Automations are limited on Safari
+syn-1734,2026-01-21,survey,smb,4,Sync is unreliable across devices after migration
+syn-1735,2026-01-22,intercom,consumer,4,Bulk actions time out
+syn-1736,2025-09-28,app_store,mid-market,5,we paused renewal due to missing features this week
+syn-1737,2025-12-14,intercom,mid-market,5,We saw multiple outages this week for our team
+syn-1738,2025-12-29,email,consumer,5,csv import mapping keeps resetting since the last update
+syn-1739,2026-01-05,app_store,mid-market,3,Trends chart is confusing in the mobile app
+syn-1740,2026-01-10,email,mid-market,3,Considering canceling because it's unreliable!!!
+syn-1741,2025-09-21,slack,consumer,2,We  paused  renewal  due  to  missing  features  since  the  last  update
+syn-1742,2026-01-17,email,consumer,5,iOS app crashes on launch in production!!!
+syn-1743,2026-02-26,slack,mid-market,1,Considering canceling because it's unreliable on the enterprise plan
+syn-1744,2025-11-28,app_store,smb,4,Duplicate records are created on import in the mobile app
+syn-1745,2026-02-25,zendesk,consumer,2,iOS app crashes on launch for our team
+syn-1746,2025-11-15,app_store,startup,3,Dashboard is painfully slow on Safari!!!
+syn-1747,2025-11-23,intercom,consumer,5,We saw multiple outages this week in production
+syn-1748,2026-01-16,intercom,enterprise,2,Billing page is confusing in production
+syn-1749,2025-09-23,slack,mid-market,1,Comments need @mentions
+syn-1750,2025-09-25,survey,consumer,4,"great product, support is fantastic in the mobile app"
+syn-1751,2025-09-28,app_store,mid-market,5,Rollback failed after update!!!
+syn-1752,2025-09-25,survey,startup,3,If  the  outage  happens  again  we  will  leave
+syn-1753,2025-12-10,intercom,mid-market,2,need custom fields for projects for our team
+syn-1754,2026-02-01,zendesk,mid-market,2,If the outage happens again we will leave this week
+syn-1755,2026-01-17,zendesk,enterprise,2,Mobile search doesn't work!!!
+syn-1756,2025-11-24,survey,smb,1,Login fails with a 500 error during onboarding!!!
+syn-1757,2026-02-27,zendesk,smb,3,Can't bulk archive projects for admins
+syn-1758,2025-11-09,zendesk,mid-market,1,Pricing feels too expensive this week
+syn-1759,2026-02-24,email,enterprise,1,charges don't match usage!!!
+syn-1760,2025-11-21,slack,startup,3,approval steps are too rigid!!!
+syn-1761,2025-11-28,intercom,consumer,5,We need recurring tasks
+syn-1762,2025-09-21,survey,mid-market,3,Zapier triggers are delayed in production
+syn-1763,2026-01-07,email,mid-market,2,A calendar view would be amazing after migration
+syn-1764,2026-02-08,intercom,enterprise,1,timezone handling is inconsistent
+syn-1765,2025-10-07,intercom,enterprise,4,The UI feels cluttered for new users
+syn-1766,2025-10-14,email,consumer,3,The mobile app feels sluggish for our team
+syn-1767,2026-02-05,survey,startup,3,We need approval workflows on Safari
+syn-1768,2026-01-27,survey,smb,3,"great product, support is fantastic this week"
+syn-1769,2026-01-22,zendesk,smb,3,rollback failed after update
+syn-1770,2025-10-11,email,smb,1,SOC2 report is required
+syn-1771,2025-12-14,intercom,consumer,3,If the outage happens again we will leave this week
+syn-1772,2026-02-01,email,smb,4,Hard to understand overage fees after migration
+syn-1773,2026-02-02,intercom,startup,1,This tool saves us hours every week for admins
+syn-1774,2026-02-01,zendesk,consumer,3,Sync is unreliable across devices this week!!!
+syn-1775,2025-12-22,app_store,consumer,4,The onboarding is not clear when multiple users edit
+syn-1776,2025-12-28,slack,mid-market,1,The analytics view is excellent on Chrome
+syn-1777,2026-02-17,zendesk,mid-market,1,The help center search doesn't work on Chrome
+syn-1778,2026-02-01,intercom,enterprise,2,Our team adopted this quickly when multiple users edit
+syn-1779,2026-02-13,slack,smb,5,Mobile app keeps logging me out
+syn-1780,2025-10-15,intercom,consumer,3,Push notifications arrive hours late for new users
+syn-1781,2026-03-13,intercom,startup,2,we paused renewal due to missing features during onboarding
+syn-1782,2025-12-04,slack,startup,3,Data refresh is too infrequent
+syn-1783,2026-02-13,email,mid-market,4,Status page didn't show the outage on Safari
+syn-1784,2026-01-17,intercom,smb,4,iOS app crashes on launch this week!!!
+syn-1785,2025-10-08,app_store,consumer,5,The onboarding is not clear after migration
+syn-1786,2026-03-08,slack,mid-market,1,I can't find teh export button since teh last update!!!
+syn-1787,2026-02-17,intercom,smb,1,Dashboard is painfully slow since the last update
+syn-1788,2025-12-13,email,mid-market,4,Retention  view  is  missing  since  the  last  update
+syn-1789,2026-01-10,zendesk,mid-market,5,Need a Jira integration during onboarding
+syn-1790,2026-02-20,email,smb,1,We were charged twice this month
+syn-1791,2026-02-22,zendesk,mid-market,5,We saw multiple outages this week on the enterprise plan
+syn-1792,2026-01-15,app_store,mid-market,4,Slack integration stopped posting
+syn-1793,2025-11-10,survey,startup,1,Add a public API for reporting on Safari
+syn-1794,2025-10-27,email,enterprise,3,Latency spikes during peak hours
+syn-1795,2025-11-05,slack,enterprise,3,Love the new dashboard
+syn-1796,2026-01-27,slack,enterprise,2,We need better onboarding help
+syn-1797,2025-10-17,intercom,mid-market,3,Data loss after migration when multiple users edit
+syn-1798,2025-10-10,app_store,startup,1,Approval steps are too rigid for new users
+syn-1799,2026-02-05,email,startup,4,Automations are limited
+syn-1800,2025-10-12,survey,smb,4,we  need  audit  logs  for  compliance
+syn-1801,2026-01-23,email,consumer,3,We paused renewal due to missing features after migration
+syn-1802,2025-10-16,email,consumer,1,I don't understand the difference between views in the mobile app
+syn-1803,2026-01-30,slack,consumer,4,Sync is unreliable across devices
+syn-1804,2025-12-02,survey,smb,5,pdf export produces a blank file
+syn-1805,2025-10-22,email,consumer,5,dashboard is painfully slow
+syn-1806,2025-11-12,app_store,enterprise,5,Pricing feels too expensive in the mobile app
+syn-1807,2026-03-10,intercom,enterprise,2,Collaboration feels clunky!!!
+syn-1808,2025-10-12,app_store,mid-market,1,App freezes when filtering by tags
+syn-1809,2025-09-24,app_store,startup,4,Collaboration feels clunky for new users
+syn-1810,2026-01-31,survey,enterprise,1,Charts take too long to render
+syn-1811,2026-01-08,zendesk,consumer,5,Too many clicks to create a report on Safari
+syn-1812,2025-12-08,zendesk,smb,1,Latency spikes during peak hours on Chrome
+syn-1813,2025-11-11,zendesk,smb,4,We saw multiple outages this week
+syn-1814,2025-09-26,app_store,startup,1,Webhooks fail intermittently
+syn-1815,2026-01-15,email,startup,3,If the outage happens again we will leave during onboarding
+syn-1816,2026-02-21,zendesk,smb,3,API docs are outdated
+syn-1817,2025-12-03,zendesk,mid-market,1,we need approval workflows on safari
+syn-1818,2026-01-03,email,consumer,2,Need custom fields for projects with large datasets
+syn-1819,2026-01-29,slack,smb,2,Need better notifications for edits on Chrome
+syn-1820,2025-12-17,intercom,consumer,1,reports  are  missing  key  metrics  for  new  users
+syn-1821,2025-10-01,zendesk,smb,2,Version history is missing in the mobile app
+syn-1822,2025-11-15,intercom,smb,5,SOC2 report is required
+syn-1823,2025-11-08,email,consumer,1,We need data residency options in the mobile app
+syn-1824,2025-09-30,email,consumer,2,"great product, support is fantastic since the last update"
+syn-1825,2026-01-28,survey,consumer,4,Support  response  was  slow  for  new  users
+syn-1826,2025-11-20,slack,smb,4,pricing feels too expensive for new users
+syn-1827,2025-11-02,intercom,enterprise,5,Retention view is missing
+syn-1828,2025-11-20,slack,startup,2,The settings menu is hard to find for admins
+syn-1829,2025-10-10,email,smb,4,System feels unstable
+syn-1830,2025-09-18,intercom,enterprise,1,Docs are missing key steps
+syn-1831,2026-01-31,intercom,enterprise,5,Funnel view would be helpful for our team
+syn-1832,2025-11-01,app_store,consumer,5,We need better onboarding help in the mobile app
+syn-1833,2025-12-19,slack,consumer,3,Need templates for common workflows this week
+syn-1834,2025-10-15,survey,consumer,5,mobile search doesn't work!!!
+syn-1835,2025-10-16,email,smb,3,A calendar view would be amazing for new users
+syn-1836,2025-10-31,survey,consumer,1,Retention view is missing in the mobile app
+syn-1837,2025-10-27,intercom,enterprise,5,A calendar view would be amazing
+syn-1838,2025-10-17,intercom,enterprise,5,Fast setup and easy to use
+syn-1839,2025-10-15,zendesk,mid-market,3,API docs are outdated after migration!!!
+syn-1840,2026-03-10,slack,smb,2,We want role-based permissions!!!
+syn-1841,2026-03-11,zendesk,consumer,2,Offline mode would be helpful on Safari!!!
+syn-1842,2026-02-26,slack,consumer,3,Numbers  don't  match  between  pages  when  multiple  users  edit!!!
+syn-1843,2025-11-15,zendesk,startup,1,the ui feels cluttered!!!
+syn-1844,2025-11-21,intercom,mid-market,3,Need weekly email reports
+syn-1845,2025-10-25,app_store,startup,1,System feels unstable in production
+syn-1846,2025-12-07,zendesk,consumer,4,Tasks are not assigned clearly
+syn-1847,2025-09-26,zendesk,consumer,2,We need a HubSpot integration on the enterprise plan
+syn-1848,2025-12-07,survey,enterprise,3,Data refresh is too infrequent for our team
+syn-1849,2025-11-28,intercom,enterprise,1,this tool saves us hours every week on the enterprise plan
+syn-1850,2025-11-29,app_store,enterprise,3,Automations are limited
+syn-1851,2026-02-05,survey,startup,2,It  is  confusing  to  invite  new  teammates  for  new  users!!!
+syn-1852,2025-11-17,intercom,consumer,5,We couldn't reach anyone during outage!!!
+syn-1853,2025-11-07,survey,smb,5,Fast  setup  and  easy  to  use  since  the  last  update
+syn-1854,2026-01-03,app_store,smb,1,Data sync failed and now it's stuck for new users
+syn-1855,2025-09-30,survey,consumer,5,This tool saves us hours every week for admins!!!
+syn-1856,2026-03-05,zendesk,smb,2,The onboarding is not clear
+syn-1857,2026-01-13,zendesk,startup,3,Add a public API for reporting for new users
+syn-1858,2025-12-14,zendesk,consumer,4,Data refresh is too infrequent in teh mobile app
+syn-1859,2026-02-24,slack,mid-market,2,The report screen is broken and won't load during onboarding
+syn-1860,2026-02-25,intercom,enterprise,4,please add dark mode
+syn-1861,2026-02-22,intercom,consumer,4,Considering canceling because it's unreliable this week
+syn-1862,2026-03-06,email,consumer,4,We need audit logs for compliance!!!
+syn-1863,2026-02-21,survey,smb,2,Offline mode would be helpful in the mobile app
+syn-1864,2026-02-14,email,consumer,1,Zapier triggers are delayed when multiple users edit
+syn-1865,2026-02-03,email,startup,4,Loading the timeline takes more than 30 seconds for new users
+syn-1866,2025-12-03,survey,mid-market,1,Need a Jira integration!!!
+syn-1867,2026-03-06,intercom,enterprise,4,We need approval workflows for new users!!!
+syn-1868,2025-11-15,intercom,mid-market,1,"Great product, support is fantastic with large datasets!!!"
+syn-1869,2025-11-13,intercom,startup,4,Approval steps are too rigid on the enterprise plan
+syn-1870,2025-11-29,intercom,startup,1,iOS app crashes on launch with large datasets
+syn-1871,2026-01-10,survey,enterprise,2,webhook retries are not documented
+syn-1872,2025-12-02,intercom,mid-market,3,This  tool  saves  us  hours  every  week  with  large  datasets!!!
+syn-1873,2025-09-24,slack,enterprise,5,Slack integration stopped posting!!!
+syn-1874,2026-03-08,zendesk,mid-market,4,Looking at alternatives because of performance
+syn-1875,2025-10-22,intercom,mid-market,3,Version history is missing this week!!!
+syn-1876,2026-02-14,email,enterprise,3,Too many notification emails
+syn-1877,2025-10-09,email,startup,3,A calendar view would be amazing
+syn-1878,2026-03-11,email,consumer,3,Tags disappear after save for new users!!!
+syn-1879,2025-10-20,intercom,consumer,1,SOC2 report is required for new users
+syn-1880,2025-10-18,slack,consumer,2,Numbers  don't  match  between  pages!!!
+syn-1881,2026-01-01,email,smb,5,System feels unstable
+syn-1882,2025-12-22,app_store,startup,2,Docs are missing key steps for our team!!!
+syn-1883,2026-02-04,intercom,smb,3,Offline mode would be helpful
+syn-1884,2025-12-29,slack,startup,4,Login fails with a 500 error!!!
+syn-1885,2026-03-08,email,enterprise,4,fast setup and easy to use for our team!!!
+syn-1886,2025-10-17,slack,startup,5,iOS app crashes on launch for admins
+syn-1887,2025-10-24,survey,startup,3,Latency spikes during peak hours with large datasets
+syn-1888,2025-09-19,zendesk,mid-market,4,We saw multiple outages this week for our team
+syn-1889,2026-02-20,app_store,enterprise,5,The onboarding is not clear
+syn-1890,2025-09-24,intercom,enterprise,3,tasks are not assigned clearly for new users
+syn-1891,2025-10-17,email,consumer,3,Please add a lower-tier plan
+syn-1892,2026-02-17,intercom,consumer,2,We need data residency options
+syn-1893,2026-02-06,slack,mid-market,5,considering canceling because it's unreliable
+syn-1894,2026-03-05,email,smb,5,Need templates for common workflows!!!
+syn-1895,2026-01-23,survey,smb,2,Need custom fields for projects in production
+syn-1896,2025-10-21,zendesk,consumer,3,This tool saves us hours every week!!!
+syn-1897,2025-12-15,email,enterprise,3,The UI feels cluttered during onboarding
+syn-1898,2026-02-28,intercom,mid-market,5,Service was down this morning
+syn-1899,2025-10-04,survey,enterprise,3,Fast setup and easy to use on the enterprise plan
+syn-1900,2025-11-22,app_store,mid-market,3,a calendar view would be amazing in the mobile app
+syn-1901,2025-11-21,survey,mid-market,3,SOC2 report is required
+syn-1902,2025-10-04,zendesk,smb,4,rollback failed after update
+syn-1903,2026-01-31,app_store,enterprise,2,Android app is missing key features for new users!!!
+syn-1904,2025-12-14,slack,startup,2,Approval steps are too rigid for our team
+syn-1905,2025-10-25,survey,consumer,3,Android app is missing key features
+syn-1906,2026-03-04,survey,enterprise,5,SOC2 report is required on the enterprise plan
+syn-1907,2026-01-19,app_store,enterprise,3,We need data residency options in the mobile app!!!
+syn-1908,2025-12-12,zendesk,smb,3,The help center search doesn't work on the enterprise plan
+syn-1909,2026-02-10,intercom,consumer,4,Need a Jira integration
+syn-1910,2025-12-17,slack,consumer,3,Billing page is confusing for admins
+syn-1911,2026-01-06,intercom,smb,1,api docs are outdated in the mobile app
+syn-1912,2026-02-20,slack,mid-market,2,It is confusing to invite new teammates this week
+syn-1913,2026-02-16,slack,consumer,4,I keep getting an error on the settings page!!!
+syn-1914,2025-10-13,email,consumer,1,Dashboard is painfully slow for our team
+syn-1915,2026-02-12,zendesk,enterprise,4,We need bulk editing for tasks
+syn-1916,2025-12-04,zendesk,smb,5,The empty state doesn't explain what to do!!!
+syn-1917,2025-12-19,app_store,enterprise,1,Charts take too long to render after migration
+syn-1918,2025-11-13,zendesk,consumer,5,Can you add Slack notifications
+syn-1919,2026-01-14,survey,enterprise,4,Need  templates  for  common  workflows
+syn-1920,2026-02-08,zendesk,consumer,5,I don't understand the difference between views on Safari
+syn-1921,2025-11-26,email,enterprise,1,Sync  is  unreliable  across  devices  with  large  datasets
+syn-1922,2025-11-05,intercom,enterprise,2,Zapier triggers are delayed on Chrome
+syn-1923,2025-12-03,email,enterprise,4,Looking at alternatives because of performance with large datasets
+syn-1924,2025-09-20,slack,smb,1,system feels unstable for admins
+syn-1925,2026-02-05,intercom,smb,1,We need better onboarding help
+syn-1926,2026-01-17,zendesk,smb,1,i don't understand the difference between views
+syn-1927,2025-10-17,zendesk,smb,5,We might churn if this isn't fixed soon since the last update
+syn-1928,2026-03-10,app_store,mid-market,1,We need data residency options for our team
+syn-1929,2025-12-04,slack,smb,4,Mobile app keeps logging me out on the enterprise plan
+syn-1930,2026-02-18,intercom,smb,1,"Great product, support is fantastic"
+syn-1931,2025-10-15,survey,enterprise,3,Navigation is inconsistent between pages
+syn-1932,2026-02-22,survey,startup,3,timezone handling is inconsistent in production
+syn-1933,2026-02-02,survey,enterprise,5,i can't find the export button in production
+syn-1934,2025-12-09,app_store,startup,4,Approval steps are too rigid during onboarding
+syn-1935,2025-11-15,intercom,smb,4,Approval steps are too rigid on the enterprise plan!!!
+syn-1936,2025-11-09,app_store,smb,2,If the outage happens again we will leave on Chrome
+syn-1937,2025-09-14,survey,mid-market,4,The report screen is broken and won't load!!!
+syn-1938,2026-02-04,survey,mid-market,5,The page lags when I open large projects in production
+syn-1939,2026-01-20,zendesk,startup,1,We need audit logs for compliance during onboarding!!!
+syn-1940,2025-10-10,zendesk,mid-market,5,Please add a lower-tier plan for new users
+syn-1941,2026-01-05,email,consumer,4,We  need  better  onboarding  help
+syn-1942,2026-03-07,slack,consumer,5,"Great product, support is fantastic in production"
+syn-1943,2025-11-24,app_store,enterprise,3,Push notifications arrive hours late during onboarding
+syn-1944,2025-12-17,app_store,smb,2,Please add a lower-tier plan for our team
+syn-1945,2025-11-30,slack,mid-market,4,Support response was slow when multiple users edit!!!
+syn-1946,2025-11-15,app_store,startup,4,we  need  annual  discounts  this  week
+syn-1947,2025-12-30,app_store,consumer,4,The empty state doesn't explain what to do this week
+syn-1948,2026-01-27,zendesk,enterprise,2,love the new dashboard on the enterprise plan
+syn-1949,2026-02-22,intercom,startup,5,We need better onboarding help
+syn-1950,2025-11-19,intercom,smb,1,i keep getting an error on the settings page with large datasets
+syn-1951,2026-01-15,intercom,startup,2,Bulk actions time out since the last update
+syn-1952,2025-12-02,app_store,smb,1,If the outage happens again we will leave since the last update!!!
+syn-1953,2026-01-16,slack,consumer,2,We need a HubSpot integration
+syn-1954,2025-10-18,intercom,startup,2,Push  notifications  arrive  hours  late
+syn-1955,2025-11-26,survey,startup,3,tasks are not assigned clearly with large datasets
+syn-1956,2026-01-05,email,consumer,3,CSV import mapping keeps resetting
+syn-1957,2025-11-07,app_store,startup,1,Two-factor  auth  looped  me  back  to  login
+syn-1958,2025-10-12,intercom,mid-market,2,Need a Jira integration on Chrome!!!
+syn-1959,2026-01-06,email,consumer,1,We  want  role-based  permissions
+syn-1960,2026-01-30,zendesk,smb,1,"Great  product,  support  is  fantastic"
+syn-1961,2026-02-12,email,mid-market,3,The page lags when I open large projects
+syn-1962,2025-10-23,email,smb,2,Please add SSO enforcement!!!
+syn-1963,2026-02-08,intercom,consumer,1,Invoicing lacks purchase order fields this week
+syn-1964,2026-01-04,app_store,enterprise,2,need better notifications for edits
+syn-1965,2025-10-07,zendesk,enterprise,1,The mobile app feels sluggish
+syn-1966,2026-01-01,zendesk,enterprise,1,iOS app crashes on launch!!!
+syn-1967,2025-10-05,intercom,consumer,2,We saw multiple outages this week when multiple users edit!!!
+syn-1968,2025-11-25,app_store,startup,3,Salesforce sync is incomplete on Safari
+syn-1969,2026-02-05,slack,enterprise,5,Offline mode would be helpful
+syn-1970,2025-10-28,app_store,smb,2,Support response was slow with large datasets!!!
+syn-1971,2025-12-22,intercom,smb,2,Considering canceling because it's unreliable on Safari
+syn-1972,2025-11-09,email,startup,2,mobile app keeps logging me out on the enterprise plan
+syn-1973,2025-10-25,zendesk,smb,3,If  the  outage  happens  again  we  will  leave
+syn-1974,2025-11-23,survey,startup,5,I can't find the export button
+syn-1975,2026-02-17,app_store,consumer,1,Invoicing lacks purchase order fields
+syn-1976,2025-12-18,slack,consumer,3,We need a HubSpot integration for new users
+syn-1977,2026-01-28,intercom,consumer,3,We need annual discounts
+syn-1978,2025-10-01,app_store,smb,1,Data loss after migration after migration
+syn-1979,2025-09-25,slack,startup,2,we saw multiple outages this week this week!!!
+syn-1980,2026-01-29,zendesk,mid-market,3,SOC2  report  is  required  during  onboarding
+syn-1981,2025-12-03,zendesk,startup,1,Add SSO support for Okta this week
+syn-1982,2025-10-16,app_store,startup,2,Push  notifications  arrive  hours  late  in  the  mobile  app
+syn-1983,2026-02-20,email,mid-market,2,API  docs  are  outdated  in  the  mobile  app!!!
+syn-1984,2025-10-13,zendesk,startup,1,Too  many  notification  emails  after  migration
+syn-1985,2025-12-01,app_store,startup,1,Latency  spikes  during  peak  hours!!!
+syn-1986,2025-12-13,intercom,enterprise,5,Support response was slow during onboarding
+syn-1987,2026-01-15,slack,enterprise,2,Exported data doesn't match dashboard since the last update!!!
+syn-1988,2025-11-22,app_store,mid-market,2,We  were  charged  twice  this  month  on  Chrome
+syn-1989,2025-11-13,slack,startup,5,I don't understand the difference between views when multiple users edit
+syn-1990,2026-01-08,email,smb,2,Collaboration feels clunky
+syn-1991,2025-10-24,survey,enterprise,1,Bulk actions time out
+syn-1992,2025-10-21,zendesk,startup,3,tags disappear after save
+syn-1993,2025-11-05,survey,consumer,3,Looking at alternatives because of performance for admins
+syn-1994,2026-01-15,survey,mid-market,4,Need templates for common workflows
+syn-1995,2026-03-13,email,smb,2,Bulk actions time out
+syn-1996,2026-01-01,zendesk,smb,5,Need weekly email reports
+syn-1997,2025-11-08,slack,startup,1,The  app  crashes  when  I  try  to  export  since  the  last  update!!!
+syn-1998,2026-02-20,email,startup,3,permissions are too broad for new users
+syn-1999,2025-11-30,email,enterprise,3,Docs are missing key steps!!!
+syn-2000,2025-11-18,survey,mid-market,5,we  need  audit  logs  for  compliance  when  multiple  users  edit
+syn-dup-syn-1727,2025-11-30,survey,consumer,5,We need audit logs for compliance
+syn-dup-syn-226,2025-11-11,email,startup,5,this tool saves us hours every week
+syn-dup-syn-23,2025-10-15,survey,consumer,5,Charges  don't  match  usage  for  our  team
+syn-dup-syn-1592,2026-02-08,slack,mid-market,4,The save button doesn't do anything when multiple users edit
+syn-dup-syn-1059,2025-09-30,email,startup,2,Zapier triggers are delayed for admins
+syn-dup-syn-631,2025-09-30,survey,enterprise,3,can you add slack notifications when multiple users edit
+syn-dup-syn-686,2025-10-31,slack,mid-market,1,This tool saves us hours every week on Chrome
+syn-dup-syn-84,2026-02-18,survey,enterprise,1,Tags disappear after save on the enterprise plan
+syn-dup-syn-1429,2025-10-17,survey,enterprise,5,We paused renewal due to missing features in production!!!
+syn-dup-syn-931,2025-09-28,survey,startup,2,We  need  annual  discounts  during  onboarding!!!
+syn-dup-syn-1331,2026-01-25,zendesk,startup,3,Considering canceling because it's unreliable in the mobile app
+syn-dup-syn-1723,2026-01-28,slack,enterprise,3,We want role-based permissions!!!
+syn-dup-syn-1716,2026-01-06,survey,startup,2,Need custom fields for projects
+syn-dup-syn-1152,2026-01-25,app_store,smb,4,Need templates for common workflows for admins
+syn-dup-syn-789,2026-01-13,email,startup,4,PDF export produces a blank file in production
+syn-dup-syn-42,2026-02-14,survey,mid-market,2,we need better onboarding help on safari
+syn-dup-syn-595,2025-09-26,email,consumer,1,Support  response  was  slow  with  large  datasets
+syn-dup-syn-2000,2025-11-18,survey,mid-market,5,we  need  audit  logs  for  compliance  when  multiple  users  edit
+syn-dup-syn-484,2026-03-01,zendesk,mid-market,1,The help center search doesn't work after migration
+syn-dup-syn-745,2025-10-03,email,consumer,5,Trends chart is confusing with large datasets
+syn-dup-syn-844,2026-01-02,slack,mid-market,3,I don't understand the difference between views during onboarding
+syn-dup-syn-1542,2026-01-13,email,startup,3,A calendar view would be amazing for admins
+syn-dup-syn-1807,2026-03-10,intercom,enterprise,2,Collaboration feels clunky!!!
+syn-dup-syn-878,2026-01-31,email,consumer,5,We need recurring tasks
+syn-dup-syn-69,2025-12-25,email,consumer,3,the ui feels cluttered this week
+syn-dup-syn-692,2026-03-13,intercom,consumer,3,Support response was slow
+syn-dup-syn-1843,2025-11-15,zendesk,startup,1,the ui feels cluttered!!!
+syn-dup-syn-75,2025-10-24,zendesk,smb,4,Loading the timeline takes more than 30 seconds after migration
+syn-dup-syn-467,2025-10-08,slack,mid-market,4,Android app is missing key features!!!
+syn-dup-syn-1446,2025-10-30,slack,consumer,3,Need better notifications for edits!!!
+syn-dup-syn-508,2025-11-30,slack,enterprise,3,Collaboration feels clunky this week
+syn-dup-syn-910,2025-11-10,zendesk,enterprise,3,Too many clicks to create a report this week
+syn-dup-syn-547,2026-02-11,app_store,mid-market,4,Android app is missing key features
+syn-dup-syn-1874,2026-03-08,zendesk,mid-market,4,Looking at alternatives because of performance
+syn-dup-syn-871,2026-01-18,survey,consumer,1,The analytics view is excellent!!!
+syn-dup-syn-1213,2026-01-29,slack,smb,3,Webhooks fail intermittently in production
+syn-dup-syn-1043,2026-01-02,slack,consumer,4,We might churn if this isn't fixed soon on the enterprise plan!!!
+syn-dup-syn-504,2026-01-27,slack,consumer,5,trends chart is confusing this week!!!
+syn-dup-syn-433,2026-02-17,email,mid-market,4,Rollback failed after update
+syn-dup-syn-56,2025-11-22,slack,consumer,3,Webhook retries are not documented
+syn-dup-syn-812,2025-11-08,slack,smb,5,This tool saves us hours every week for new users
+syn-dup-syn-990,2026-01-17,survey,enterprise,5,CSV import mapping keeps resetting for admins
+syn-dup-syn-1321,2026-01-04,email,smb,2,Trends chart is confusing
+syn-dup-syn-902,2025-10-17,survey,smb,5,sync is unreliable across devices during onboarding
+syn-dup-syn-1364,2026-03-01,intercom,smb,4,permissions  are  too  broad
+syn-dup-syn-46,2025-11-26,survey,consumer,1,Offline mode would be helpful during onboarding
+syn-dup-syn-1675,2026-03-13,intercom,mid-market,5,We need audit logs for compliance!!!!!!
+syn-dup-syn-829,2026-03-12,zendesk,smb,2,I don't understand the difference between views on the enterprise plan
+syn-dup-syn-965,2026-03-06,zendesk,smb,1,Please add dark mode
+syn-dup-syn-1436,2025-10-25,slack,mid-market,3,Too many notification emails when multiple users edit
+syn-dup-syn-1621,2025-09-29,survey,smb,3,the  help  center  search  doesn't  work
+syn-dup-syn-1818,2026-01-03,email,consumer,2,Need custom fields for projects with large datasets
+syn-dup-syn-1853,2025-11-07,survey,smb,5,Fast  setup  and  easy  to  use  since  the  last  update
+syn-dup-syn-247,2025-12-09,survey,startup,3,We need recurring tasks!!!
+syn-dup-syn-1123,2026-02-22,zendesk,mid-market,3,Trends chart is confusing since the last update
+syn-dup-syn-1911,2026-01-06,intercom,smb,1,api docs are outdated in the mobile app
+syn-dup-syn-278,2026-02-22,intercom,enterprise,2,We were charged twice this month on Chrome!!!
+syn-dup-syn-375,2026-02-21,app_store,mid-market,5,funnel view would be helpful in production
+syn-dup-syn-1506,2025-12-01,zendesk,mid-market,3,duplicate records are created on import this week
+syn-dup-syn-376,2025-10-03,intercom,consumer,5,Charges don't match usage
+syn-dup-syn-862,2026-02-24,intercom,consumer,4,offline mode would be helpful this week
+syn-dup-syn-841,2025-12-05,intercom,enterprise,2,Tasks are not assigned clearly
+syn-dup-syn-1819,2026-01-29,slack,smb,2,Need better notifications for edits on Chrome
+syn-dup-syn-1757,2026-02-27,zendesk,smb,3,Can't bulk archive projects for admins
+syn-dup-syn-974,2026-03-03,intercom,enterprise,4,Please support multi-currency billing after migration
+syn-dup-syn-1867,2026-03-06,intercom,enterprise,4,We need approval workflows for new users!!!
+syn-dup-syn-1177,2025-12-28,email,consumer,1,Trends chart is confusing this week!!!
+syn-dup-syn-1316,2025-10-19,survey,consumer,3,Exported data doesn't match dashboard
+syn-dup-syn-576,2026-02-04,survey,smb,2,android app is missing key features this week!!!!!!
+syn-dup-syn-1590,2025-11-25,app_store,startup,4,Support response was slow during onboarding!!!
+syn-dup-syn-167,2026-03-02,intercom,mid-market,3,Trends chart is confusing
+syn-dup-syn-1259,2026-03-06,slack,startup,1,The analytics view is excellent when multiple users edit
+syn-dup-syn-34,2026-01-14,zendesk,enterprise,2,rollback failed after update for admins
+syn-dup-syn-1580,2025-11-27,survey,enterprise,4,The  onboarding  is  not  clear  on  Chrome
+syn-dup-syn-1049,2025-11-05,intercom,consumer,3,Login fails with a 500 error for new users
+syn-dup-syn-926,2026-01-18,intercom,mid-market,4,our team adopted this quickly
+syn-dup-syn-1041,2025-12-31,survey,consumer,3,file upload stalls at 90% this week
+syn-dup-syn-1326,2025-09-14,intercom,consumer,4,We need cohort analysis for new users
+syn-dup-syn-1039,2025-10-30,slack,startup,1,If the outage happens again we will leave in production
+syn-dup-syn-883,2026-01-05,slack,enterprise,5,Need better notifications for edits
+syn-dup-syn-674,2026-02-14,email,consumer,1,It is confusing to invite new teammates
+syn-dup-syn-447,2025-10-22,survey,enterprise,5,Too many clicks to create a report since the last update
+syn-dup-syn-1029,2025-12-26,app_store,startup,2,We saw multiple outages this week
+syn-dup-syn-1557,2026-03-03,app_store,consumer,5,add sso support for okta in production
+syn-dup-syn-675,2025-11-20,email,startup,1,Charts take too long to render on Chrome
+syn-dup-syn-1385,2025-09-24,zendesk,smb,4,exported data doesn't match dashboard when multiple users edit!!!
+syn-dup-syn-1225,2025-12-12,zendesk,mid-market,2,please add dark mode when multiple users edit
+syn-dup-syn-1656,2026-03-13,app_store,smb,2,We need data residency options in the mobile app!!!
+syn-dup-syn-1693,2025-11-14,slack,startup,5,Too many notification emails!!!
+syn-dup-syn-96,2026-02-07,survey,startup,3,i can't find the export button for our team
+syn-dup-syn-794,2025-12-06,slack,consumer,4,Retention view is missing after migration
+syn-dup-syn-1539,2025-12-06,intercom,enterprise,2,Mobile search doesn't work this week
+syn-dup-syn-421,2026-02-20,intercom,smb,5,The onboarding is not clear for admins!!!
+syn-dup-syn-1173,2025-12-13,email,consumer,2,Need  weekly  email  reports  in  production
+syn-dup-syn-850,2026-01-01,zendesk,smb,1,Please add SSO enforcement!!!
+syn-dup-syn-419,2025-10-14,email,startup,4,We paused renewal due to missing features
+syn-dup-syn-624,2025-10-10,app_store,enterprise,4,Need  a  Jira  integration!!!
+syn-dup-syn-1393,2025-10-13,survey,consumer,3,We couldn't reach anyone during outage
+syn-dup-syn-1666,2026-03-12,app_store,smb,4,We might churn if this isn't fixed soon on the enterprise plan
+syn-dup-syn-347,2026-02-11,survey,mid-market,4,Timezone handling is inconsistent
